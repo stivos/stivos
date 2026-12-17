@@ -1,0 +1,49 @@
+---
+import { shop } from '../lib/catalog';
+
+const remindersCurrent = Astro.url.pathname.startsWith('/reminders');
+---
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="/">
+      <img src="/brand/stivos-logo-black.png" alt="Stivos" width="90" height="28" decoding="async" />
+    </a>
+
+    <nav class="nav-desktop" aria-label="Primary">
+      <ul>
+        <li><a href="/#shop">Shop</a></li>
+        <li><a href="/#about">About</a></li>
+        <li>
+          <a href="/reminders/" aria-current={remindersCurrent ? 'page' : undefined}>Reminders help</a>
+        </li>
+        <li>
+          <a class="ext" href={shop.etsyShopUrl} rel="noopener">
+            Etsy shop
+            <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false">
+              <path d="M2.5 9.5 L9.5 2.5 M4.5 2.5 H9.5 V7.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <details class="nav-mobile">
+      <summary>
+        <span class="when-closed">Menu</span>
+        <span class="when-open">Close</span>
+      </summary>
+      <nav aria-label="Primary">
+        <a href="/#shop">Shop</a>
+        <a href="/#about">About</a>
+        <a href="/reminders/" aria-current={remindersCurrent ? 'page' : undefined}>Reminders help</a>
+        <a class="ext" href={shop.etsyShopUrl} rel="noopener">
+          Etsy shop
+          <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false">
+            <path d="M2.5 9.5 L9.5 2.5 M4.5 2.5 H9.5 V7.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+      </nav>
+    </details>
+  </div>
+</header>

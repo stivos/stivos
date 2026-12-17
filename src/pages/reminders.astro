@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { reminderFileUrl, remindersProducts, shop } from '../lib/catalog';
+
+await getCollection('products');
+
+const planners = remindersProducts();
+const description =
+  "Your planner has buttons that add gentle reminders to your calendar. If a button didn't work, add them here.";
+---
+
+<Base title="Reminders help | Stivos" description={description}>
+  <article class="section reminders">
+    <div class="wrap narrow">
+      <h1>Reminders help</h1>
+      <p class="intro">{description}</p>
+      {
+        planners.length > 1 && (
+          <ul class="jump">
+            {planners.map((product) => (
+              <li>
+                <a href={`#${product.slug}`}>{product.name}</a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+      {
+        planners.map((product) => (
+          <section id={product.slug} class="reminder" data-reveal>
+            <h2>{product.name}</h2>
+            <p class="subtitle">{product.subtitle}</p>
+            <h3>Google Calendar</h3>
+            <p>
+              Tap the Google button inside your PDF. It opens Google Calendar with the event filled
+              in. Tap Save.
+            </p>
+            <h3>Apple Calendar</h3>
+            <p class="quiet">iPhone, iPad, Mac</p>
+            <p>
+              <a class="btn btn-ink" href={reminderFileUrl(product.reminders)} rel="noopener">
+                Open the reminder page
+              </a>
+            </p>
+            <p>Tap a reminder, then Add to Calendar.</p>
+            <h3>Tip</h3>
+            <p>Change the time in your calendar if you like. Deleting the event removes the reminder.</p>
+            <p>
+              Still stuck? <a href={shop.etsyShopUrl} rel="noopener">Message us on Etsy</a> and we'll help.
+            </p>
+          </section>
+        ))
+      }
+    </div>
+  </article>
+</Base>

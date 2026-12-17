@@ -1,0 +1,126 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Img from '../../components/Img.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import {
+  buyUrl,
+  formatPrice,
+  productImages,
+  products,
+  relatedProducts,
+  socialImage,
+} from '../../lib/catalog';
+import { optimizedImage, sizes } from '../../lib/images';
+
+export async function getStaticPaths() {
+  await getCollection('products');
+  return products.map((product) => ({
+    params: { slug: product.slug },
+    props: { product },
+  }));
+}
+
+const { product } = Astro.props;
+if (!Astro.site) throw new Error('Set site in astro.config.mjs');
+
+const images = productImages(product);
+const buy = buyUrl(product);
+const related = relatedProducts(product.slug);
+const title = `${product.name}: ${product.subtitle} | Stivos`;
+const cover = optimizedImage(product.image);
+const share = socialImage(product.image);
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: product.name,
+  description: product.blurb,
+  image: new URL(product.image, Astro.site).href,
+  url: buy,
+  offers: {
+    '@type': 'Offer',
+    price: product.price.toFixed(2),
+    priceCurrency: 'USD',
+    url: buy,
+  },
+}).replace(/</g, '\\u003c');
+---
+
+<Base
+  title={title}
+  description={product.blurb}
+  image={share}
+  imageAlt={product.name}
+  imageWidth={cover.width}
+  imageHeight={cover.height}
+  preload={{ ...cover, sizes: sizes.gallery }}
+  jsonLd={jsonLd}
+>
+  <div class="wrap product">
+    <div class="product-grid">
+      <div class="gallery">
+        <div class="slides">
+          {
+            images.map((src, index) => (
+              <figure class="slide">
+                <Img
+                  src={src}
+                  alt={index === 0 ? product.name : `${product.name}, image ${index + 1}`}
+                  sizes={sizes.gallery}
+                  priority={index === 0}
+                />
+              </figure>
+            ))
+          }
+        </div>
+        <div class="thumbs" role="radiogroup" aria-label="Product images">
+          {
+            images.map((src, index) => (
+              <label>
+                <input type="radio" name="gallery" checked={index === 0} />
+                <Img src={src} alt="" sizes={sizes.thumb} crop="thumb" />
+                <span class="sr-only">Show image {index + 1}</span>
+              </label>
+            ))
+          }
+        </div>
+      </div>
+
+      <div class="product-info">
+        <p class="eyebrow">{product.category}</p>
+        <h1>{product.name}</h1>
+        <p class="subtitle">{product.subtitle}</p>
+        <p class="price">{formatPrice(product.price)}</p>
+        <p class="blurb">{product.blurb}</p>
+        <ul class="highlights">
+          {product.highlights.map((item) => <li>{item}</li>)}
+        </ul>
+        <a class="btn btn-ink btn-buy" href={buy} rel="noopener">Buy on Etsy</a>
+        {
+          product.reminders && (
+            <aside class="note">
+              <p>
+                Bought this? <a href={`/reminders/#${product.slug}`}>Add your calendar reminders</a>
+              </p>
+            </aside>
+          )
+        }
+      </div>
+    </div>
+  </div>
+
+  {
+    related.length > 0 && (
+      <section class="section related" data-reveal>
+        <div class="wrap">
+          <h2>You may also like</h2>
+          <ul class="grid">
+            {related.map((item) => (
+              <ProductCard product={item} />
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+</Base>

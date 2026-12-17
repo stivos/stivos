@@ -1,0 +1,126 @@
+{
+  "shop": {
+    "name": "Stivos",
+    "tagline": "Calm, organized living.",
+    "etsyShopUrl": "https://www.etsy.com/shop/Stivos",
+    "pinterestUrl": "https://www.pinterest.com/stivos_shop/",
+    "remindersBaseUrl": "https://stivos.github.io/r/"
+  },
+  "products": [
+    {
+      "slug": "tax-season-organizer",
+      "name": "Tax Season Organizer",
+      "subtitle": "2026 Tax Year · Filing 2027",
+      "category": "Planners",
+      "price": 7.99,
+      "blurb": "Tax season, sorted. Every form, receipt and date in one calm place, plus a spreadsheet that adds up your side hustle for you.",
+      "highlights": [
+        "13-page clickable PDF",
+        "Google Sheets + Excel version",
+        "Google & Apple Calendar reminders"
+      ],
+      "image": "/products/tax-season-organizer/cover.webp",
+      "gallery": [
+        "/products/tax-season-organizer/02.webp",
+        "/products/tax-season-organizer/03.webp",
+        "/products/tax-season-organizer/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4642215240/tax-organizer-2026-printable-digital-tax",
+      "reminders": "tax-organizer",
+      "featured": true,
+      "added": "2026-12-17"
+    },
+    {
+      "slug": "3-goal-year-2027-planner",
+      "name": "The 3-Goal Year",
+      "subtitle": "2027 Goal Planner",
+      "category": "Planners",
+      "price": 5.99,
+      "blurb": "Pick 3 goals. Actually finish them. A calm, clickable 2027 planner that checks in with you all year.",
+      "highlights": [
+        "11 linked pages",
+        "Google & Apple Calendar reminders",
+        "iPad, tablet or print"
+      ],
+      "image": "/products/3-goal-year-2027-planner/cover.webp",
+      "gallery": [
+        "/products/3-goal-year-2027-planner/02.webp",
+        "/products/3-goal-year-2027-planner/03.webp",
+        "/products/3-goal-year-2027-planner/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4640517437/2027-goal-planner-3-goal-year-clickable",
+      "reminders": "goal-planner",
+      "featured": true,
+      "added": "2026-12-15"
+    },
+    {
+      "slug": "steady-adhd-planner",
+      "name": "Steady",
+      "subtitle": "The ADHD Planner",
+      "category": "Planners",
+      "price": 6.99,
+      "blurb": "One thing at a time. Plan by energy, not by guilt, with gentle reminders so your brain doesn't have to remember.",
+      "highlights": [
+        "19 linked pages",
+        "Google & Apple Calendar reminders",
+        "Undated, use any year"
+      ],
+      "image": "/products/steady-adhd-planner/cover.webp",
+      "gallery": [
+        "/products/steady-adhd-planner/02.webp",
+        "/products/steady-adhd-planner/03.webp",
+        "/products/steady-adhd-planner/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4641319612/adhd-planner-digital-undated-adhd-daily",
+      "reminders": "adhd",
+      "featured": true,
+      "added": "2026-12-16"
+    },
+    {
+      "slug": "softer-days-journal",
+      "name": "Softer Days",
+      "subtitle": "Self-Care & Mood Journal",
+      "category": "Wellness",
+      "price": 6.99,
+      "blurb": "Notice. Breathe. Be kind to you. 43 gentle, guided pages for two minutes a day, or only the hard days.",
+      "highlights": [
+        "43 guided pages",
+        "Google & Apple Calendar reminders",
+        "Mood tracker & feelings wheel"
+      ],
+      "image": "/products/softer-days-journal/cover.webp",
+      "gallery": [
+        "/products/softer-days-journal/02.webp",
+        "/products/softer-days-journal/03.webp",
+        "/products/softer-days-journal/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4641374565/self-care-journal-printable-mood-tracker",
+      "reminders": "softer-days",
+      "featured": true,
+      "added": "2026-12-16"
+    },
+    {
+      "slug": "kitchen-almanac",
+      "name": "Kitchen Almanac",
+      "subtitle": "8 Printable Kitchen & Bar Cart Charts",
+      "category": "Home Prints",
+      "price": 7.99,
+      "blurb": "Useful and lovely. Eight cobalt charts to hang where you actually cook, brew and pour.",
+      "highlights": [
+        "8 prints",
+        "300 dpi, sizes up to 24x36 in",
+        "Print at home or a print shop"
+      ],
+      "image": "/products/kitchen-almanac/cover.webp",
+      "gallery": [
+        "/products/kitchen-almanac/02.webp",
+        "/products/kitchen-almanac/03.webp",
+        "/products/kitchen-almanac/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4641419943/kitchen-wall-art-set-of-8-printable",
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-16"
+    }
+  ]
+}

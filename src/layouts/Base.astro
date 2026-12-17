@@ -1,0 +1,113 @@
+---
+import '@fontsource/poppins/latin-300.css';
+import '@fontsource/poppins/latin-400.css';
+import '@fontsource/poppins/latin-500.css';
+import '@fontsource/poppins/latin-600.css';
+import '@fontsource/playfair-display/latin-400-italic.css';
+import '../styles/global.css';
+import type { PreloadImage } from '../lib/images';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  preload?: PreloadImage;
+  jsonLd?: string;
+  bare?: boolean;
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  image = '/og/og-default.jpg',
+  imageAlt = 'Stivos. Calm, organized living.',
+  imageWidth,
+  imageHeight,
+  preload,
+  jsonLd,
+  bare = false,
+  noindex = false,
+} = Astro.props;
+
+if (!Astro.site) {
+  throw new Error('Set site in astro.config.mjs');
+}
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL(image, Astro.site).href;
+const imageType = image.endsWith('.png') ? 'image/png' : image.endsWith('.webp') ? 'image/webp' : 'image/jpeg';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta name="theme-color" content={bare ? '#141414' : '#F6F1E6'} />
+    <meta property="og:site_name" content="Stivos" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta property="og:image:type" content={imageType} />
+    {imageWidth && <meta property="og:image:width" content={String(imageWidth)} />}
+    {imageHeight && <meta property="og:image:height" content={String(imageHeight)} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={imageAlt} />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {
+      preload && (
+        <link
+          rel="preload"
+          as="image"
+          href={preload.src}
+          imagesrcset={preload.srcset}
+          imagesizes={preload.sizes}
+          fetchpriority="high"
+        />
+      )
+    }
+    {jsonLd && <script is:inline type="application/ld+json" set:html={jsonLd} />}
+    <script is:inline>
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('reveal');
+        window.setTimeout(() => {
+          if (window.__stivosEnhanced) return;
+          document.querySelectorAll('[data-reveal]').forEach((node) => node.classList.add('is-in'));
+        }, 2000);
+      }
+    </script>
+    <noscript>
+      <style>
+        [data-reveal] { opacity: 1 !important; transform: none !important; }
+      </style>
+    </noscript>
+  </head>
+  <body class:list={[{ 'is-bare': bare }]}>
+    <a class="skip" href="#content">Skip to content</a>
+    {bare ? null : <Header />}
+    <main id="content" tabindex="-1" class:list={[{ missing: bare }]}>
+      <slot />
+    </main>
+    {bare ? null : <Footer />}
+    <script>
+      import '../scripts/enhance.ts';
+    </script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+---
+import { optimizedImage } from '../lib/images';
+
+interface Props {
+  src: string;
+  alt: string;
+  sizes: string;
+  crop?: 'full' | 'card' | 'thumb';
+  loading?: 'eager' | 'lazy';
+  priority?: boolean;
+  class?: string;
+}
+
+const {
+  src,
+  alt,
+  sizes,
+  crop = 'full',
+  loading = 'lazy',
+  priority = false,
+  class: className,
+} = Astro.props;
+
+const image = optimizedImage(src, crop);
+---
+
+<img
+  class:list={[className]}
+  src={image.src}
+  srcset={image.srcset}
+  sizes={sizes}
+  width={image.width}
+  height={image.height}
+  alt={alt}
+  loading={priority ? 'eager' : loading}
+  decoding="async"
+  fetchpriority={priority ? 'high' : undefined}
+/>

@@ -1,0 +1,87 @@
+import { existsSync, readFileSync } from 'node:fs';
+import path from 'node:path';
+import { assertUniqueSlugs, catalogSchema, type Product, type Shop } from './schema';
+
+function publicFile(urlPath: string): string {
+  return path.join(process.cwd(), 'public', ...urlPath.split('/').filter(Boolean));
+}
+
+function loadCatalog(): { shop: Shop; products: Product[] } {
+  const file = path.join(process.cwd(), 'src/data/products.json');
+  const parsed = catalogSchema.parse(JSON.parse(readFileSync(file, 'utf8')));
+  assertUniqueSlugs(parsed.products);
+
+  for (const product of parsed.products) {
+    for (const image of [product.image, ...product.gallery]) {
+      if (!existsSync(publicFile(image))) {
+        throw new Error(`Missing image for "${product.slug}": ${image}`);
+      }
+    }
+  }
+
+  const products = [...parsed.products].sort((a, b) => b.added.localeCompare(a.added));
+  return { shop: parsed.shop, products };
+}
+
+const catalog = loadCatalog();
+
+export type { Product, Shop };
+
+export const shop: Shop = catalog.shop;
+
+export const products: Product[] = catalog.products;
+
+export const categories: string[] = products.reduce<string[]>((list, product) => {
+  if (!list.includes(product.category)) list.push(product.category);
+  return list;
+}, []);
+
+export function buyUrl(product: Pick<Product, 'etsyUrl'>): string {
+  const listing = product.etsyUrl.trim();
+  return listing || shop.etsyShopUrl;
+}
+
+export function reminderFileUrl(folder: string): string {
+  const base = shop.remindersBaseUrl.endsWith('/')
+    ? shop.remindersBaseUrl
+    : `${shop.remindersBaseUrl}/`;
+  const url = new URL(`${folder}/`, base);
+  if (!url.href.startsWith(base)) {
+    throw new Error(`Reminder link must stay on ${base}`);
+  }
+  return url.href;
+}
+
+export function formatPrice(price: number): string {
+  return new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+  }).format(price);
+}
+
+export function featuredProduct(): Product {
+  return products.find((product) => product.featured) ?? products[0];
+}
+
+export function relatedProducts(slug: string, limit = 3): Product[] {
+  const current = products.find((product) => product.slug === slug);
+  const others = products.filter((product) => product.slug !== slug);
+  if (!current) return others.slice(0, limit);
+  const same = others.filter((product) => product.category === current.category);
+  const rest = others.filter((product) => product.category !== current.category);
+  return [...same, ...rest].slice(0, limit);
+}
+
+export function productImages(product: Product): string[] {
+  return [product.image, ...product.gallery];
+}
+
+export function remindersProducts(): Array<Product & { reminders: string }> {
+  return products.filter((product): product is Product & { reminders: string } => product.reminders !== null);
+}
+
+export function socialImage(image: string): string {
+  if (!image.endsWith('.webp')) return image;
+  const jpg = image.replace(/\.webp$/, '.jpg');
+  return existsSync(publicFile(jpg)) ? jpg : image;
+}

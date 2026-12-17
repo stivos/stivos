@@ -1,0 +1,112 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ProductCard from '../components/ProductCard.astro';
+import Img from '../components/Img.astro';
+import { categories, featuredProduct, products, shop } from '../lib/catalog';
+import { optimizedImage, sizes } from '../lib/images';
+
+await getCollection('products');
+
+const hero = featuredProduct();
+const heroImage = optimizedImage(hero.image);
+const description =
+  'Original digital planners, journals and printable wall art for calm, organized living. Instant download on Etsy.';
+---
+
+<Base
+  title="Stivos | Calm, organized living. Digital planners & printables"
+  description={description}
+  image="/og/og-default.jpg"
+  imageAlt="Stivos. Calm, organized living."
+  imageWidth={1200}
+  imageHeight={630}
+  preload={{ ...heroImage, sizes: sizes.hero }}
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Digital planners & printables</p>
+        <h1>
+          Calm, <em>organized</em> living<span class="sr-only">.</span><img
+            class="period"
+            src="/brand/smiley.png"
+            alt=""
+            aria-hidden="true"
+            width="32"
+            height="32"
+          />
+        </h1>
+        <p class="lede">Original planners, journals and wall prints, ready to download and use today.</p>
+        <div class="hero-actions">
+          <a class="btn btn-white" href="#shop">Shop the collection</a>
+          <a class="btn btn-ghost" href={shop.etsyShopUrl} rel="noopener">Visit our Etsy shop</a>
+        </div>
+      </div>
+      <a class="hero-figure" href={`/products/${hero.slug}/`}>
+        <Img src={hero.image} alt={hero.name} sizes={sizes.hero} priority />
+      </a>
+    </div>
+  </section>
+
+  <ul class="cats" aria-label="Categories">
+    {categories.map((category) => <li>{category}</li>)}
+  </ul>
+
+  <section class="section" id="shop">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Shop</h2>
+        <div class="filters" role="group" aria-label="Filter by category" data-filters>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          {
+            categories.map((category) => (
+              <button type="button" data-filter={category} aria-pressed="false">
+                {category}
+              </button>
+            ))
+          }
+        </div>
+      </div>
+      <p class="sr-only" aria-live="polite" data-filter-status></p>
+      <ul class="grid" data-reveal>
+        {products.map((product) => <ProductCard product={product} />)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="why" id="why" aria-labelledby="why-title" data-reveal>
+    <div class="wrap">
+      <h2 id="why-title">Why Stivos</h2>
+      <div class="why-grid">
+        <div>
+          <h3>Your own originals</h3>
+          <p>Every design is made in-house, never a resold template.</p>
+        </div>
+        <div>
+          <h3>Instant download</h3>
+          <p>Files arrive right after checkout.</p>
+        </div>
+        <div>
+          <h3>Reminders built in</h3>
+          <p>Planners add gentle reminders to Google & Apple Calendar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about" data-reveal>
+    <div class="wrap about-grid">
+      <img src="/brand/smiley.png" alt="" width="88" height="88" />
+      <div>
+        <h2>Made for <em>calmer</em> days</h2>
+        <p>
+          Stivos makes planners, journals and printables that help you feel on top of things without
+          the overwhelm. Every design is my own, made in a clean, quiet style that looks good on your
+          iPad or printed on your desk. Everything is an instant digital download, and if anything
+          isn't right, message me and I'll help.
+        </p>
+      </div>
+    </div>
+  </section>
+</Base>

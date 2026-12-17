@@ -1,0 +1,32 @@
+---
+import { buyUrl, formatPrice, type Product } from '../lib/catalog';
+import { sizes } from '../lib/images';
+import Img from './Img.astro';
+
+interface Props {
+  product: Product;
+}
+
+const { product } = Astro.props;
+const href = `/products/${product.slug}/`;
+---
+
+<li class="card" data-category={product.category}>
+  <article>
+    <div class="card-media">
+      <Img src={product.image} alt={product.name} sizes={sizes.card} crop="card" />
+    </div>
+    <p class="eyebrow">{product.category}</p>
+    <h3>
+      <a href={href}>
+        {product.name}
+        <span>{product.subtitle}</span>
+      </a>
+    </h3>
+    <p class="price">{formatPrice(product.price)}</p>
+    <p class="blurb" title={product.blurb}>{product.blurb}</p>
+    <a class="text-link" href={buyUrl(product)} rel="noopener">
+      View on Etsy<span class="sr-only">: {product.name}</span>
+    </a>
+  </article>
+</li>
