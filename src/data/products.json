@@ -8,6 +8,29 @@
   },
   "products": [
     {
+      "slug": "home-reset-cleaning-planner",
+      "name": "Home Reset Cleaning Planner",
+      "subtitle": "Tap a room. Reset it.",
+      "category": "Planners",
+      "price": 7.99,
+      "blurb": "A cleaning planner you navigate like your home. Tap a room to open its list, track it all in a spreadsheet that colors your home map, and get reminded about the jobs you forget.",
+      "highlights": [
+        "19 clickable pages, light + dark mode",
+        "Google Sheets + Excel home map",
+        "12 Google & Apple Calendar reminders"
+      ],
+      "image": "/products/home-reset-cleaning-planner/cover.webp",
+      "gallery": [
+        "/products/home-reset-cleaning-planner/02.webp",
+        "/products/home-reset-cleaning-planner/03.webp",
+        "/products/home-reset-cleaning-planner/04.webp"
+      ],
+      "etsyUrl": "",
+      "reminders": "home-reset",
+      "featured": true,
+      "added": "2026-12-17"
+    },
+    {
       "slug": "tax-season-organizer",
       "name": "Tax Season Organizer",
       "subtitle": "2026 Tax Year · Filing 2027",
