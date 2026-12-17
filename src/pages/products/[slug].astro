@@ -95,7 +95,16 @@ const jsonLd = JSON.stringify({
         <ul class="highlights">
           {product.highlights.map((item) => <li>{item}</li>)}
         </ul>
-        <a class="btn btn-ink btn-buy" href={buy} rel="noopener">Buy on Etsy</a>
+        <div class="product-actions">
+          <a class="btn btn-ink btn-buy" href={buy} rel="noopener">Buy on Etsy</a>
+          {
+            product.demoUrl && (
+              <a class="btn btn-outline" href={product.demoUrl} rel="noopener">
+                Try the demo
+              </a>
+            )
+          }
+        </div>
         {
           product.reminders && (
             <aside class="note">

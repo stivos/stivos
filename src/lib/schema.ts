@@ -38,6 +38,7 @@ export const productSchema = z.object({
     .string()
     .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
     .nullable(),
+  demoUrl: z.string().url().nullable().optional(),
   featured: z.boolean(),
   added: addedDate,
 });

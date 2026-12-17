@@ -783,10 +783,29 @@ a.btn {
   flex: none;
 }
 
+.product-actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 32px;
+}
+
 .btn-buy {
   width: 100%;
   min-height: 56px;
-  margin-top: 32px;
+  margin-top: 0;
+}
+
+.btn-outline {
+  width: 100%;
+  min-height: 56px;
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.btn-outline:hover {
+  background: var(--ink);
+  color: var(--white);
 }
 
 .note {

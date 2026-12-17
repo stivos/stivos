@@ -8,6 +8,30 @@
   },
   "products": [
     {
+      "slug": "bill-runway-budget-planner",
+      "name": "The Bill Runway",
+      "subtitle": "Know which paycheck pays the rent.",
+      "category": "Planners",
+      "price": 12.99,
+      "blurb": "A budget planner and bill tracker that works as a real app in your browser. See your balance after every payday and bill, budget by paycheck, and add bill reminders to your calendar. Works offline and on your phone, with no account.",
+      "highlights": [
+        "11-page app, light + dark mode",
+        "30 to 90 day bill runway + paycheck view",
+        "Google & Apple Calendar bill reminders"
+      ],
+      "image": "/products/bill-runway-budget-planner/cover.webp",
+      "gallery": [
+        "/products/bill-runway-budget-planner/02.webp",
+        "/products/bill-runway-budget-planner/03.webp",
+        "/products/bill-runway-budget-planner/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4642933785/bill-tracker-budget-planner-app-2027",
+      "reminders": null,
+      "demoUrl": "https://stivos.github.io/demo/bill-runway/",
+      "featured": true,
+      "added": "2026-12-17"
+    },
+    {
       "slug": "home-reset-cleaning-planner",
       "name": "Home Reset Cleaning Planner",
       "subtitle": "Tap a room. Reset it.",
@@ -25,7 +49,7 @@
         "/products/home-reset-cleaning-planner/03.webp",
         "/products/home-reset-cleaning-planner/04.webp"
       ],
-      "etsyUrl": "",
+      "etsyUrl": "https://www.etsy.com/listing/4642873920/cleaning-planner-digital-home-reset",
       "reminders": "home-reset",
       "featured": true,
       "added": "2026-12-17"
