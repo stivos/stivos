@@ -8,11 +8,104 @@
   },
   "products": [
     {
+      "slug": "no-spend-january",
+      "name": "No-Spend January 2027 Challenge",
+      "subtitle": "Buy nothing. Count every $0 day.",
+      "category": "Planners",
+      "price": 5.99,
+      "blurb": "A 31-day no-spend challenge: fill every $0 day red, park every want for 48 hours, and let the spreadsheet count your streak and what you didn't spend.",
+      "highlights": [
+        "10 clickable pages for iPad or print",
+        "Excel + Google Sheets tracker with live counters",
+        "3 Google & Apple Calendar reminders"
+      ],
+      "image": "/products/no-spend-january/cover.webp",
+      "gallery": [
+        "/products/no-spend-january/02.webp",
+        "/products/no-spend-january/03.webp",
+        "/products/no-spend-january/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4643749547/no-spend-challenge-january-2027-digital",
+      "reminders": "no-spend",
+      "featured": true,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "habit-tracker-2027",
+      "name": "2027 Habit Tracker",
+      "subtitle": "365 days, one square at a time.",
+      "category": "Planners",
+      "price": 6.99,
+      "blurb": "Give every habit its whole year on one page. Fill a square each day you keep it, and let the Excel or Google Sheets version count your streaks.",
+      "highlights": [
+        "28 clickable pages for iPad or print",
+        "Excel + Google Sheets tracker with live streaks",
+        "4 Google & Apple Calendar reminders"
+      ],
+      "image": "/products/habit-tracker-2027/cover.webp",
+      "gallery": [
+        "/products/habit-tracker-2027/02.webp",
+        "/products/habit-tracker-2027/03.webp",
+        "/products/habit-tracker-2027/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4643742511/2027-habit-tracker-pdf-excel-google",
+      "reminders": "habit-tracker",
+      "featured": true,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "new-year-reset-kit",
+      "name": "The New Year Reset Kit",
+      "subtitle": "Close the books on 2026.",
+      "category": "Planners",
+      "price": 7.99,
+      "blurb": "Twenty clickable pages to start 2027 clean: look back, clear the clutter with eight timed checklists, cut the subscriptions you don't use, and run one 90-day sprint.",
+      "highlights": [
+        "20 clickable pages, light + dark",
+        "Subscription audit spreadsheet with a live savings total",
+        "4 Google & Apple Calendar reminders"
+      ],
+      "image": "/products/new-year-reset-kit/cover.webp",
+      "gallery": [
+        "/products/new-year-reset-kit/02.webp",
+        "/products/new-year-reset-kit/03.webp",
+        "/products/new-year-reset-kit/04.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4643726528/new-year-reset-planner-2027-digital",
+      "reminders": "reset-kit",
+      "featured": true,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "night-shift-2027-planner",
+      "name": "Night Shift 2027 Digital Planner",
+      "subtitle": "Dated · Hyperlinked · Dark + light mode",
+      "category": "Planners",
+      "price": 6.99,
+      "blurb": "Your year, after dark. A fully dated, hyperlinked 2027 planner for GoodNotes and iPad, with a Sunday Reset every week and Year in Pixels.",
+      "highlights": [
+        "548 linked pages, dated for 2027",
+        "Dark + light, Monday or Sunday start",
+        "Google & Apple Calendar reminders",
+        "46 stickers + 16 iPad icons"
+      ],
+      "image": "/products/night-shift-2027-planner/cover.webp",
+      "gallery": [
+        "/products/night-shift-2027-planner/02.webp",
+        "/products/night-shift-2027-planner/03.webp",
+        "/products/night-shift-2027-planner/04.webp"
+      ],
+      "etsyUrl": "",
+      "reminders": "digital-planner",
+      "featured": true,
+      "added": "2026-12-17"
+    },
+    {
       "slug": "bill-runway-budget-planner",
       "name": "The Bill Runway",
       "subtitle": "Know which paycheck pays the rent.",
       "category": "Planners",
-      "price": 12.99,
+      "price": 14.99,
       "blurb": "A budget planner and bill tracker that works as a real app in your browser. See your balance after every payday and bill, budget by paycheck, and add bill reminders to your calendar. Works offline and on your phone, with no account.",
       "highlights": [
         "11-page app, light + dark mode",
@@ -76,29 +169,6 @@
       "reminders": "tax-organizer",
       "featured": true,
       "added": "2026-12-17"
-    },
-    {
-      "slug": "3-goal-year-2027-planner",
-      "name": "The 3-Goal Year",
-      "subtitle": "2027 Goal Planner",
-      "category": "Planners",
-      "price": 5.99,
-      "blurb": "Pick 3 goals. Actually finish them. A calm, clickable 2027 planner that checks in with you all year.",
-      "highlights": [
-        "11 linked pages",
-        "Google & Apple Calendar reminders",
-        "iPad, tablet or print"
-      ],
-      "image": "/products/3-goal-year-2027-planner/cover.webp",
-      "gallery": [
-        "/products/3-goal-year-2027-planner/02.webp",
-        "/products/3-goal-year-2027-planner/03.webp",
-        "/products/3-goal-year-2027-planner/04.webp"
-      ],
-      "etsyUrl": "https://www.etsy.com/listing/4640517437/2027-goal-planner-3-goal-year-clickable",
-      "reminders": "goal-planner",
-      "featured": true,
-      "added": "2026-12-15"
     },
     {
       "slug": "steady-adhd-planner",
