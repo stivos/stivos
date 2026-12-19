@@ -8,6 +8,34 @@
   },
   "products": [
     {
+      "slug": "2027-vision-board-kit-printable",
+      "name": "2027 Vision Board Kit Printable",
+      "subtitle": "Dream softly. Plan clearly. A cozy 2027 vision board kit with 12 board…",
+      "category": "Planners",
+      "price": 6.99,
+      "blurb": "Dream softly. Plan clearly. A cozy 2027 vision board kit with 12 board layouts, 600 words to cut out, and a 90-day plan for every dream.",
+      "highlights": [
+        "Jan 1: make your board",
+        "Apr 1, Jul 1, Oct 1: \"still true?\" check-in",
+        "Sundays + Dec 31: a quick glance and a look back",
+        "Print at home (US Letter) or use it in GoodNotes"
+      ],
+      "image": "/products/2027-vision-board-kit-printable/cover.webp",
+      "gallery": [
+        "/products/2027-vision-board-kit-printable/02.webp",
+        "/products/2027-vision-board-kit-printable/03.webp",
+        "/products/2027-vision-board-kit-printable/04.webp",
+        "/products/2027-vision-board-kit-printable/05.webp",
+        "/products/2027-vision-board-kit-printable/06.webp",
+        "/products/2027-vision-board-kit-printable/07.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4644150072/2027-vision-board-kit-printable-vision",
+      "etsyListingId": 4644150072,
+      "reminders": "vision-board",
+      "featured": true,
+      "added": "2026-12-19"
+    },
+    {
       "slug": "night-shift-2027-planner",
       "name": "2027 Digital Planner Dark Mode",
       "subtitle": "Your year, after dark. A fully dated, hyperlinked 2027 digital planner for…",

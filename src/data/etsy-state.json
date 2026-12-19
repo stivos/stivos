@@ -1,7 +1,41 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-19T15:13:53.285Z",
+  "syncedAt": "2026-12-19T15:26:32.032Z",
   "listings": {
+    "4644150072": {
+      "slug": "2027-vision-board-kit-printable",
+      "updated": 1797693663,
+      "images": [
+        {
+          "listing_image_id": 9068331190,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9116153305,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9068331594,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9068331808,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9068331984,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9116153965,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9068332438,
+          "file": "07.webp"
+        }
+      ]
+    },
     "4643749547": {
       "slug": "no-spend-january",
       "updated": 1797640167,
