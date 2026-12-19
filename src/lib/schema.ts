@@ -34,6 +34,7 @@ export const productSchema = z.object({
   image: imagePath,
   gallery: z.array(imagePath),
   etsyUrl: z.union([z.literal(''), z.string().url()]),
+  etsyListingId: z.number().int().positive().optional(),
   reminders: z
     .string()
     .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)

@@ -5,6 +5,7 @@
   "version": "1.0.0",
   "scripts": {
     "images": "node scripts/optimize-images.mjs",
+    "sync": "node scripts/sync-etsy.mjs",
     "predev": "node scripts/optimize-images.mjs",
     "prebuild": "node scripts/optimize-images.mjs",
     "dev": "astro dev",

@@ -8,117 +8,171 @@
   },
   "products": [
     {
-      "slug": "no-spend-january",
-      "name": "No-Spend January 2027 Challenge",
-      "subtitle": "Buy nothing. Count every $0 day.",
+      "slug": "2027-vision-board-kit-printable",
+      "name": "2027 Vision Board Kit Printable",
+      "subtitle": "Dream softly. Plan clearly. A cozy 2027 vision board kit with 12 board…",
       "category": "Planners",
-      "price": 5.99,
-      "blurb": "A 31-day no-spend challenge: fill every $0 day red, park every want for 48 hours, and let the spreadsheet count your streak and what you didn't spend.",
+      "price": 6.99,
+      "blurb": "Dream softly. Plan clearly. A cozy 2027 vision board kit with 12 board layouts, 600 words to cut out, and a 90-day plan for every dream.",
       "highlights": [
-        "10 clickable pages for iPad or print",
-        "Excel + Google Sheets tracker with live counters",
-        "3 Google & Apple Calendar reminders"
+        "Jan 1: make your board",
+        "Apr 1, Jul 1, Oct 1: \"still true?\" check-in",
+        "Sundays + Dec 31: a quick glance and a look back",
+        "Print at home (US Letter) or use it in GoodNotes"
       ],
-      "image": "/products/no-spend-january/cover.webp",
+      "image": "/products/2027-vision-board-kit-printable/cover.webp",
       "gallery": [
-        "/products/no-spend-january/02.webp",
-        "/products/no-spend-january/03.webp",
-        "/products/no-spend-january/04.webp"
+        "/products/2027-vision-board-kit-printable/02.webp",
+        "/products/2027-vision-board-kit-printable/03.webp",
+        "/products/2027-vision-board-kit-printable/04.webp",
+        "/products/2027-vision-board-kit-printable/05.webp",
+        "/products/2027-vision-board-kit-printable/06.webp",
+        "/products/2027-vision-board-kit-printable/07.webp"
       ],
-      "etsyUrl": "https://www.etsy.com/listing/4643749547/no-spend-challenge-january-2027-digital",
-      "reminders": "no-spend",
+      "etsyUrl": "https://www.etsy.com/listing/4644150072/2027-vision-board-kit-printable-vision",
+      "etsyListingId": 4644150072,
+      "reminders": "vision-board",
+      "featured": true,
+      "added": "2026-12-19"
+    },
+    {
+      "slug": "night-shift-2027-planner",
+      "name": "2027 Digital Planner Dark Mode",
+      "subtitle": "Your year, after dark. A fully dated, hyperlinked 2027 digital planner for…",
+      "category": "Planners",
+      "price": 6.99,
+      "blurb": "Your year, after dark. A fully dated, hyperlinked 2027 digital planner for GoodNotes and iPad, in a dark mode that's easy on the eyes at night. Light mode included.",
+      "highlights": [
+        "Calendar reminders: tap once to add \"Plan your day\" (8am daily), \"Sunday reset\" (6pm Sundays) and \"Monthly…",
+        "46 GoodNotes stickers (labels, washi tape, highlights, markers), dark + light",
+        "16 iPad home screen icons + easy \"Open Planner\" shortcut steps",
+        "Fully dated January to December 2027"
+      ],
+      "image": "/products/night-shift-2027-planner/cover.webp",
+      "gallery": [
+        "/products/night-shift-2027-planner/02.webp",
+        "/products/night-shift-2027-planner/03.webp",
+        "/products/night-shift-2027-planner/04.webp",
+        "/products/night-shift-2027-planner/05.webp",
+        "/products/night-shift-2027-planner/06.webp",
+        "/products/night-shift-2027-planner/07.webp",
+        "/products/night-shift-2027-planner/08.webp",
+        "/products/night-shift-2027-planner/09.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4642994304/2027-digital-planner-dark-mode-goodnotes",
+      "etsyListingId": 4642994304,
+      "reminders": "digital-planner",
       "featured": true,
       "added": "2026-12-18"
     },
     {
       "slug": "habit-tracker-2027",
-      "name": "2027 Habit Tracker",
+      "name": "2027 Habit Tracker PDF + Excel Google Sheets",
       "subtitle": "365 days, one square at a time.",
       "category": "Planners",
       "price": 6.99,
-      "blurb": "Give every habit its whole year on one page. Fill a square each day you keep it, and let the Excel or Google Sheets version count your streaks.",
+      "blurb": "365 days, one square at a time. A 2027 habit tracker where every habit gets its whole year on one page, plus an Excel and Google Sheets version that counts your streaks for you.",
       "highlights": [
-        "28 clickable pages for iPad or print",
-        "Excel + Google Sheets tracker with live streaks",
-        "4 Google & Apple Calendar reminders"
+        "Best streak for every habit",
+        "This month's % and days kept per month",
+        "The year grid turns green as you go",
+        "Every night at 9 pm: daily check-in"
       ],
       "image": "/products/habit-tracker-2027/cover.webp",
       "gallery": [
         "/products/habit-tracker-2027/02.webp",
         "/products/habit-tracker-2027/03.webp",
-        "/products/habit-tracker-2027/04.webp"
+        "/products/habit-tracker-2027/04.webp",
+        "/products/habit-tracker-2027/05.webp",
+        "/products/habit-tracker-2027/06.webp",
+        "/products/habit-tracker-2027/07.webp"
       ],
       "etsyUrl": "https://www.etsy.com/listing/4643742511/2027-habit-tracker-pdf-excel-google",
+      "etsyListingId": 4643742511,
       "reminders": "habit-tracker",
       "featured": true,
       "added": "2026-12-18"
     },
     {
       "slug": "new-year-reset-kit",
-      "name": "The New Year Reset Kit",
-      "subtitle": "Close the books on 2026.",
+      "name": "New Year Reset Planner 2027",
+      "subtitle": "Close the books on 2026. Start 2027 clean.",
       "category": "Planners",
       "price": 7.99,
-      "blurb": "Twenty clickable pages to start 2027 clean: look back, clear the clutter with eight timed checklists, cut the subscriptions you don't use, and run one 90-day sprint.",
+      "blurb": "Close the books on 2026. Start 2027 clean. A 20-page clickable reset kit with a subscription audit that adds up what you'll save, eight timed checklists, and one 90-day sprint.",
       "highlights": [
-        "20 clickable pages, light + dark",
-        "Subscription audit spreadsheet with a live savings total",
-        "4 Google & Apple Calendar reminders"
+        "Live \"kept in 2027\" total",
+        "Clean Slate tracker with minutes left",
+        "90-day sprint progress bar",
+        "Jan 1: Reset Day"
       ],
       "image": "/products/new-year-reset-kit/cover.webp",
       "gallery": [
         "/products/new-year-reset-kit/02.webp",
         "/products/new-year-reset-kit/03.webp",
-        "/products/new-year-reset-kit/04.webp"
+        "/products/new-year-reset-kit/04.webp",
+        "/products/new-year-reset-kit/05.webp",
+        "/products/new-year-reset-kit/06.webp",
+        "/products/new-year-reset-kit/07.webp"
       ],
       "etsyUrl": "https://www.etsy.com/listing/4643726528/new-year-reset-planner-2027-digital",
+      "etsyListingId": 4643726528,
       "reminders": "reset-kit",
       "featured": true,
       "added": "2026-12-18"
     },
     {
-      "slug": "night-shift-2027-planner",
-      "name": "Night Shift 2027 Digital Planner",
-      "subtitle": "Dated · Hyperlinked · Dark + light mode",
+      "slug": "no-spend-january",
+      "name": "No Spend Challenge January 2027",
+      "subtitle": "Buy nothing for 31 days. Watch the $0 days add up.",
       "category": "Planners",
-      "price": 6.99,
-      "blurb": "Your year, after dark. A fully dated, hyperlinked 2027 planner for GoodNotes and iPad, with a Sunday Reset every week and Year in Pixels.",
+      "price": 5.99,
+      "blurb": "Buy nothing for 31 days. Watch the $0 days add up. A no-spend January challenge with a fill-it-red calendar, a 48-hour want list and a spreadsheet that counts for you.",
       "highlights": [
-        "548 linked pages, dated for 2027",
-        "Dark + light, Monday or Sunday start",
-        "Google & Apple Calendar reminders",
-        "46 stickers + 16 iPad icons"
+        "Live $0-day counter, longest streak and current streak",
+        "Want list with a 48-hour \"wait until\" date and Bought / Skipped",
+        "Not-spent total adds up every skipped want",
+        "Weekly totals fill in on their own"
       ],
-      "image": "/products/night-shift-2027-planner/cover.webp",
+      "image": "/products/no-spend-january/cover.webp",
       "gallery": [
-        "/products/night-shift-2027-planner/02.webp",
-        "/products/night-shift-2027-planner/03.webp",
-        "/products/night-shift-2027-planner/04.webp"
+        "/products/no-spend-january/02.webp",
+        "/products/no-spend-january/03.webp",
+        "/products/no-spend-january/04.webp",
+        "/products/no-spend-january/05.webp",
+        "/products/no-spend-january/06.webp",
+        "/products/no-spend-january/07.webp"
       ],
-      "etsyUrl": "",
-      "reminders": "digital-planner",
+      "etsyUrl": "https://www.etsy.com/listing/4643749547/no-spend-challenge-january-2027-digital",
+      "etsyListingId": 4643749547,
+      "reminders": "no-spend",
       "featured": true,
-      "added": "2026-12-17"
+      "added": "2026-12-18"
     },
     {
       "slug": "bill-runway-budget-planner",
-      "name": "The Bill Runway",
+      "name": "Bill Tracker & Budget Planner App 2027",
       "subtitle": "Know which paycheck pays the rent.",
       "category": "Planners",
       "price": 14.99,
-      "blurb": "A budget planner and bill tracker that works as a real app in your browser. See your balance after every payday and bill, budget by paycheck, and add bill reminders to your calendar. Works offline and on your phone, with no account.",
+      "blurb": "Know which paycheck pays the rent. The Bill Runway is a budget planner and bill tracker that works as a real app in your browser, not a PDF. It shows your balance after every payday and bill, so tight weeks never surprise you.",
       "highlights": [
-        "11-page app, light + dark mode",
-        "30 to 90 day bill runway + paycheck view",
-        "Google & Apple Calendar bill reminders"
+        "See your balance after every payday and bill",
+        "The tightest day is flagged before it comes",
+        "Switch between 30, 60 and 90 days",
+        "+ Google Calendar and + Apple Calendar on every bill"
       ],
       "image": "/products/bill-runway-budget-planner/cover.webp",
       "gallery": [
         "/products/bill-runway-budget-planner/02.webp",
         "/products/bill-runway-budget-planner/03.webp",
-        "/products/bill-runway-budget-planner/04.webp"
+        "/products/bill-runway-budget-planner/04.webp",
+        "/products/bill-runway-budget-planner/05.webp",
+        "/products/bill-runway-budget-planner/06.webp",
+        "/products/bill-runway-budget-planner/07.webp"
       ],
       "etsyUrl": "https://www.etsy.com/listing/4642933785/bill-tracker-budget-planner-app-2027",
+      "etsyListingId": 4642933785,
       "reminders": null,
       "demoUrl": "https://stivos.github.io/demo/bill-runway/",
       "featured": true,
@@ -126,116 +180,142 @@
     },
     {
       "slug": "home-reset-cleaning-planner",
-      "name": "Home Reset Cleaning Planner",
-      "subtitle": "Tap a room. Reset it.",
+      "name": "Cleaning Planner Digital",
+      "subtitle": "Tap a room. Reset it. A cleaning planner you navigate like your home: tap a…",
       "category": "Planners",
       "price": 7.99,
-      "blurb": "A cleaning planner you navigate like your home. Tap a room to open its list, track it all in a spreadsheet that colors your home map, and get reminded about the jobs you forget.",
+      "blurb": "Tap a room. Reset it. A cleaning planner you navigate like your home: tap a room on the floor-plan map and its list opens, with minutes for every job.",
       "highlights": [
-        "19 clickable pages, light + dark mode",
-        "Google Sheets + Excel home map",
-        "12 Google & Apple Calendar reminders"
+        "Rooms turn blue when they're done, yellow when something is due, coral when it's overdue",
+        "Home Reset score, overdue count and minutes due at a glance",
+        "80+ ready-made tasks, plus empty rows for your own",
+        "Change the AC filter, test smoke alarms, clean the dryer vent and 9 more"
       ],
       "image": "/products/home-reset-cleaning-planner/cover.webp",
       "gallery": [
         "/products/home-reset-cleaning-planner/02.webp",
         "/products/home-reset-cleaning-planner/03.webp",
-        "/products/home-reset-cleaning-planner/04.webp"
+        "/products/home-reset-cleaning-planner/04.webp",
+        "/products/home-reset-cleaning-planner/05.webp",
+        "/products/home-reset-cleaning-planner/06.webp",
+        "/products/home-reset-cleaning-planner/07.webp",
+        "/products/home-reset-cleaning-planner/08.webp"
       ],
       "etsyUrl": "https://www.etsy.com/listing/4642873920/cleaning-planner-digital-home-reset",
+      "etsyListingId": 4642873920,
       "reminders": "home-reset",
       "featured": true,
       "added": "2026-12-17"
     },
     {
       "slug": "tax-season-organizer",
-      "name": "Tax Season Organizer",
-      "subtitle": "2026 Tax Year · Filing 2027",
+      "name": "Tax Organizer 2026 Printable & Digital",
+      "subtitle": "Tax season, sorted. Every form, receipt and date in one calm place.",
       "category": "Planners",
       "price": 7.99,
-      "blurb": "Tax season, sorted. Every form, receipt and date in one calm place, plus a spreadsheet that adds up your side hustle for you.",
+      "blurb": "Tax season, sorted. Every form, receipt and date in one calm place. A 13-page clickable PDF plus a Google Sheets / Excel version that adds up your side hustle numbers for you.",
       "highlights": [
-        "13-page clickable PDF",
-        "Google Sheets + Excel version",
-        "Google & Apple Calendar reminders"
+        "Dashboard: forms gathered, income, expenses, profit, miles",
+        "Monthly totals and an income chart, filled in for you",
+        "\"Still waiting on\" list pulls from your checklist",
+        "Gather your forms (Feb 1) and chase missing ones (Feb 16)"
       ],
       "image": "/products/tax-season-organizer/cover.webp",
       "gallery": [
         "/products/tax-season-organizer/02.webp",
         "/products/tax-season-organizer/03.webp",
-        "/products/tax-season-organizer/04.webp"
+        "/products/tax-season-organizer/04.webp",
+        "/products/tax-season-organizer/05.webp",
+        "/products/tax-season-organizer/06.webp",
+        "/products/tax-season-organizer/07.webp"
       ],
       "etsyUrl": "https://www.etsy.com/listing/4642215240/tax-organizer-2026-printable-digital-tax",
+      "etsyListingId": 4642215240,
       "reminders": "tax-organizer",
       "featured": true,
       "added": "2026-12-17"
     },
     {
       "slug": "steady-adhd-planner",
-      "name": "Steady",
-      "subtitle": "The ADHD Planner",
+      "name": "ADHD Digital Planner with Google & Apple Calendar Reminders",
+      "subtitle": "One thing at a time.",
       "category": "Planners",
       "price": 6.99,
-      "blurb": "One thing at a time. Plan by energy, not by guilt, with gentle reminders so your brain doesn't have to remember.",
+      "blurb": "One thing at a time.",
       "highlights": [
-        "19 linked pages",
-        "Google & Apple Calendar reminders",
-        "Undated, use any year"
+        "Plan your day (every morning)",
+        "Start your one thing (weekdays)",
+        "Evening brain dump (every evening)",
+        "Weekly Reset Day (Sundays) Google Calendar: one tap, it opens filled in. Apple Calendar (iPhone, iPad, Mac):…"
       ],
       "image": "/products/steady-adhd-planner/cover.webp",
       "gallery": [
         "/products/steady-adhd-planner/02.webp",
         "/products/steady-adhd-planner/03.webp",
-        "/products/steady-adhd-planner/04.webp"
+        "/products/steady-adhd-planner/04.webp",
+        "/products/steady-adhd-planner/05.webp",
+        "/products/steady-adhd-planner/06.webp"
       ],
       "etsyUrl": "https://www.etsy.com/listing/4641319612/adhd-planner-digital-undated-adhd-daily",
+      "etsyListingId": 4641319612,
       "reminders": "adhd",
       "featured": true,
       "added": "2026-12-16"
     },
     {
-      "slug": "softer-days-journal",
-      "name": "Softer Days",
-      "subtitle": "Self-Care & Mood Journal",
-      "category": "Wellness",
-      "price": 6.99,
-      "blurb": "Notice. Breathe. Be kind to you. 43 gentle, guided pages for two minutes a day, or only the hard days.",
-      "highlights": [
-        "43 guided pages",
-        "Google & Apple Calendar reminders",
-        "Mood tracker & feelings wheel"
-      ],
-      "image": "/products/softer-days-journal/cover.webp",
-      "gallery": [
-        "/products/softer-days-journal/02.webp",
-        "/products/softer-days-journal/03.webp",
-        "/products/softer-days-journal/04.webp"
-      ],
-      "etsyUrl": "https://www.etsy.com/listing/4641374565/self-care-journal-printable-mood-tracker",
-      "reminders": "softer-days",
-      "featured": true,
-      "added": "2026-12-16"
-    },
-    {
       "slug": "kitchen-almanac",
-      "name": "Kitchen Almanac",
-      "subtitle": "8 Printable Kitchen & Bar Cart Charts",
+      "name": "Kitchen Wall Art Set of 8",
+      "subtitle": "Useful and lovely. Kitchen Almanac is a set of 8 printable charts in deep…",
       "category": "Home Prints",
       "price": 7.99,
-      "blurb": "Useful and lovely. Eight cobalt charts to hang where you actually cook, brew and pour.",
+      "blurb": "Useful and lovely. Kitchen Almanac is a set of 8 printable charts in deep cobalt and butter yellow, made to hang where you actually cook, brew and pour.",
       "highlights": [
-        "8 prints",
-        "300 dpi, sizes up to 24x36 in",
-        "Print at home or a print shop"
+        "I. The Egg Clock: boil times from runny to hard",
+        "II. Coffee, by Ratio: espresso to latte, six cups",
+        "III. Oven Guide: Fahrenheit, Celsius and what to bake at each heat",
+        "IV. Kitchen Conversions: cups, tablespoons, teaspoons and milliliters"
       ],
       "image": "/products/kitchen-almanac/cover.webp",
       "gallery": [
         "/products/kitchen-almanac/02.webp",
         "/products/kitchen-almanac/03.webp",
-        "/products/kitchen-almanac/04.webp"
+        "/products/kitchen-almanac/04.webp",
+        "/products/kitchen-almanac/05.webp",
+        "/products/kitchen-almanac/06.webp",
+        "/products/kitchen-almanac/07.webp",
+        "/products/kitchen-almanac/08.webp",
+        "/products/kitchen-almanac/09.webp"
       ],
       "etsyUrl": "https://www.etsy.com/listing/4641419943/kitchen-wall-art-set-of-8-printable",
+      "etsyListingId": 4641419943,
       "reminders": null,
+      "featured": true,
+      "added": "2026-12-16"
+    },
+    {
+      "slug": "softer-days-journal",
+      "name": "Self Care Journal with Google & Apple Calendar Reminders",
+      "subtitle": "Notice. Breathe. Be kind to you.",
+      "category": "Wellness",
+      "price": 6.99,
+      "blurb": "Notice. Breathe. Be kind to you.",
+      "highlights": [
+        "Morning check-in (every day, 8:30 am)",
+        "Evening gratitude (every day, 9:00 pm)",
+        "Weekly reflection (Sundays, 6:00 pm) Works with Google Calendar and Apple Calendar on iPhone, iPad and Mac.…",
+        "7 Daily Check-Ins: mood faces, energy, anxiety, sleep, feeling words, self-care basics, gratitude"
+      ],
+      "image": "/products/softer-days-journal/cover.webp",
+      "gallery": [
+        "/products/softer-days-journal/02.webp",
+        "/products/softer-days-journal/03.webp",
+        "/products/softer-days-journal/04.webp",
+        "/products/softer-days-journal/05.webp",
+        "/products/softer-days-journal/06.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4641374565/self-care-journal-printable-mood-tracker",
+      "etsyListingId": 4641374565,
+      "reminders": "softer-days",
       "featured": true,
       "added": "2026-12-16"
     }
