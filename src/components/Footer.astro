@@ -6,15 +6,21 @@ const year = new Date().getFullYear();
 
 <footer class="site-footer">
   <div class="wrap">
-    <a class="footer-logo" href="/">
-      <img src="/brand/stivos-logo-white.png" alt="Stivos" width="103" height="32" decoding="async" />
-    </a>
-    <p class="tagline">{shop.tagline}</p>
-    <ul class="footer-links">
-      <li><a href={shop.etsyShopUrl} rel="noopener">Etsy shop</a></li>
-      <li><a href={shop.pinterestUrl} rel="noopener">Pinterest</a></li>
-      <li><a href="/reminders/">Reminders help</a></li>
-    </ul>
+    <div class="footer-grid">
+      <div>
+        <a class="footer-logo" href="/">
+          <img src="/brand/stivos-logo-white.png" alt="Stivos" width="103" height="32" decoding="async" />
+        </a>
+        <p class="tagline">{shop.tagline}</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/#shop">Shop</a></li>
+        <li><a href="/#why">Why</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href={shop.etsyShopUrl} rel="noopener">Etsy shop</a></li>
+        <li><a href={shop.pinterestUrl} rel="noopener">Pinterest</a></li>
+      </ul>
+    </div>
     <p class="legal">© {year} Stivos. Designs are original and for personal use.</p>
   </div>
 </footer>

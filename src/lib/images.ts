@@ -18,8 +18,8 @@ export interface PreloadImage extends OptimizedImage {
 }
 
 export const sizes = {
-  hero: '(min-width: 960px) 520px, calc(100vw - 48px)',
-  card: '(min-width: 1000px) 360px, (min-width: 700px) 46vw, calc(100vw - 48px)',
+  hero: '(min-width: 960px) 680px, calc(100vw - 40px)',
+  card: '(min-width: 960px) 360px, (min-width: 700px) 46vw, calc(100vw - 48px)',
   gallery: '(min-width: 960px) 640px, calc(100vw - 48px)',
   thumb: '72px',
 } as const;

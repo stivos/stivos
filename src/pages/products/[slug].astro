@@ -57,6 +57,11 @@ const jsonLd = JSON.stringify({
   jsonLd={jsonLd}
 >
   <div class="wrap product">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="/#shop">Shop</a>
+      <span aria-hidden="true">/</span>
+      <span>{product.name}</span>
+    </nav>
     <div class="product-grid">
       <div class="gallery">
         <div class="slides">
@@ -122,6 +127,7 @@ const jsonLd = JSON.stringify({
     related.length > 0 && (
       <section class="section related" data-reveal>
         <div class="wrap">
+          <p class="eyebrow">Keep looking</p>
           <h2>You may also like</h2>
           <ul class="grid">
             {related.map((item) => (
