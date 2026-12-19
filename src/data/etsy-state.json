@@ -1,0 +1,358 @@
+{
+  "shopId": 69650659,
+  "syncedAt": "2026-12-19T15:13:53.285Z",
+  "listings": {
+    "4643749547": {
+      "slug": "no-spend-january",
+      "updated": 1797640167,
+      "images": [
+        {
+          "listing_image_id": 9113178409,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9113178521,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9065357720,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9065357884,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9065357994,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9113179121,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9113179303,
+          "file": "07.webp"
+        }
+      ]
+    },
+    "4643742511": {
+      "slug": "habit-tracker-2027",
+      "updated": 1797638362,
+      "images": [
+        {
+          "listing_image_id": 9065310004,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9113131387,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9065310278,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9113131693,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9065310640,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9113132107,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9113132295,
+          "file": "07.webp"
+        }
+      ]
+    },
+    "4643726528": {
+      "slug": "new-year-reset-kit",
+      "updated": 1797638401,
+      "images": [
+        {
+          "listing_image_id": 9113080429,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9113080809,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9113080955,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9113081131,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9113081269,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9065260920,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9113081557,
+          "file": "07.webp"
+        }
+      ]
+    },
+    "4642994304": {
+      "slug": "night-shift-2027-planner",
+      "updated": 1797556465,
+      "images": [
+        {
+          "listing_image_id": 9107829863,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9060006776,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9107830161,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9060007012,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9060007124,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9107830513,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9060007386,
+          "file": "07.webp"
+        },
+        {
+          "listing_image_id": 9107830773,
+          "file": "08.webp"
+        },
+        {
+          "listing_image_id": 9107830939,
+          "file": "09.webp"
+        }
+      ]
+    },
+    "4642933785": {
+      "slug": "bill-runway-budget-planner",
+      "updated": 1797549220,
+      "images": [
+        {
+          "listing_image_id": 9059404580,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9059406156,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9107227291,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9059406752,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9107227961,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9059407450,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9059407660,
+          "file": "07.webp"
+        }
+      ]
+    },
+    "4642873920": {
+      "slug": "home-reset-cleaning-planner",
+      "updated": 1797544195,
+      "images": [
+        {
+          "listing_image_id": 9059211208,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9059211438,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9107032221,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9059211968,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9107032809,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9107033127,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9107033313,
+          "file": "07.webp"
+        },
+        {
+          "listing_image_id": 9107033449,
+          "file": "08.webp"
+        }
+      ]
+    },
+    "4642215240": {
+      "slug": "tax-season-organizer",
+      "updated": 1797474364,
+      "images": [
+        {
+          "listing_image_id": 9102143301,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9054334272,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9102146073,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9102146735,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9102147165,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9054334236,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9054332924,
+          "file": "07.webp"
+        }
+      ]
+    },
+    "4641419943": {
+      "slug": "kitchen-almanac",
+      "updated": 1797394441,
+      "images": [
+        {
+          "listing_image_id": 9096382181,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9096382313,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9048567598,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9096382655,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9096382795,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9048568082,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9048569692,
+          "file": "07.webp"
+        },
+        {
+          "listing_image_id": 9048569850,
+          "file": "08.webp"
+        },
+        {
+          "listing_image_id": 9096385687,
+          "file": "09.webp"
+        }
+      ]
+    },
+    "4641374565": {
+      "slug": "softer-days-journal",
+      "updated": 1797471009,
+      "images": [
+        {
+          "listing_image_id": 9101903835,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9101904399,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9101904381,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9101904501,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9101904589,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9101904691,
+          "file": "06.webp"
+        }
+      ]
+    },
+    "4641319612": {
+      "slug": "steady-adhd-planner",
+      "updated": 1797466803,
+      "images": [
+        {
+          "listing_image_id": 9053612124,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9053612308,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9053612538,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9053612802,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9101426843,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9101427123,
+          "file": "06.webp"
+        }
+      ]
+    }
+  }
+}
