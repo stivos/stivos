@@ -459,11 +459,8 @@ async function productExtras({ listing, slug, previous, reminderFolders, demoFol
   const demoFromCopy = description.match(/https:\/\/stivos\.github\.io\/demo\/[a-z0-9-]+\/?/i)?.[0] || null;
 
   let reminders = previous?.reminders ?? null;
-  if (previous == null) {
-    reminders =
-      reminderFromCopy ||
-      reminderFolders.find((folder) => folder === slug || slug.includes(folder) || folder.includes(slug)) ||
-      null;
+  if (!reminders) {
+    reminders = reminderFromCopy || matchReminderFolder(listing, slug, reminderFolders);
   } else if (reminderFromCopy) {
     reminders = reminderFromCopy;
   }
@@ -477,6 +474,18 @@ async function productExtras({ listing, slug, previous, reminderFolders, demoFol
   }
 
   return { reminders, demoUrl };
+}
+
+function matchReminderFolder(listing, slug, reminderFolders) {
+  const slugMatch = reminderFolders.find((folder) => folder === slug || slug.includes(folder) || folder.includes(slug));
+  if (slugMatch) return slugMatch;
+
+  const haystack = normalize(`${slug} ${listing.title || ''} ${(listing.tags || []).join(' ')} ${listing.description || ''}`);
+  const tokenMatches = reminderFolders.filter((folder) => {
+    const tokens = folder.split('-').filter((token) => token.length > 2);
+    return tokens.length > 0 && tokens.every((token) => haystack.includes(token));
+  });
+  return tokenMatches.length === 1 ? tokenMatches[0] : null;
 }
 
 function uniqueSlug(base, listingId, used) {

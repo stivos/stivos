@@ -37,7 +37,7 @@ The sync writes `src/data/products.json`, `src/data/etsy-state.json`, and the li
 
 Shop name, tagline, Pinterest URL, and reminders base URL stay in the `shop` object in `src/data/products.json`. Product names, prices, photos, listing URLs, and categories come from Etsy.
 
-Reminder and demo links are kept when a listing was already on the site. New listings pick them up from the Etsy description or from matching folders on `stivos.github.io`.
+Reminder and demo links are kept when a listing was already on the site. New listings, and listings that still have no reminder link, pick them up from the Etsy description or from matching folders on `stivos.github.io`.
 
 ### After you add or change a listing on Etsy
 

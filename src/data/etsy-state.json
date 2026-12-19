@@ -1,10 +1,70 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-19T15:26:32.032Z",
+  "syncedAt": "2026-12-19T22:21:59.493Z",
   "listings": {
+    "4644388768": {
+      "slug": "2027-reading-journal-google-sheets",
+      "updated": 1797718149,
+      "images": [
+        {
+          "listing_image_id": 9117838127,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9117747757,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9117747893,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9069925294,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9069925438,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9069925586,
+          "file": "06.webp"
+        }
+      ]
+    },
+    "4644367003": {
+      "slug": "2027-workout-tracker-google-sheets",
+      "updated": 1797718047,
+      "images": [
+        {
+          "listing_image_id": 9069740966,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9117564251,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9069741308,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9117564603,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9069741644,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9069741812,
+          "file": "06.webp"
+        }
+      ]
+    },
     "4644150072": {
       "slug": "2027-vision-board-kit-printable",
-      "updated": 1797693663,
+      "updated": 1797697672,
       "images": [
         {
           "listing_image_id": 9068331190,
@@ -288,7 +348,7 @@
     },
     "4641419943": {
       "slug": "kitchen-almanac",
-      "updated": 1797394441,
+      "updated": 1797717916,
       "images": [
         {
           "listing_image_id": 9096382181,
@@ -330,10 +390,10 @@
     },
     "4641374565": {
       "slug": "softer-days-journal",
-      "updated": 1797471009,
+      "updated": 1797718114,
       "images": [
         {
-          "listing_image_id": 9101903835,
+          "listing_image_id": 9117834591,
           "file": "cover.webp"
         },
         {
@@ -360,10 +420,10 @@
     },
     "4641319612": {
       "slug": "steady-adhd-planner",
-      "updated": 1797466803,
+      "updated": 1797718130,
       "images": [
         {
-          "listing_image_id": 9053612124,
+          "listing_image_id": 9117836603,
           "file": "cover.webp"
         },
         {

@@ -8,6 +8,33 @@
   },
   "products": [
     {
+      "slug": "2027-reading-journal-google-sheets",
+      "name": "2027 Reading Journal Google Sheets",
+      "subtitle": "Finish the books you start. A 2027 reading journal that tells you how many…",
+      "category": "Wellness",
+      "price": 6.99,
+      "blurb": "Finish the books you start. A 2027 reading journal that tells you how many pages to read tonight.",
+      "highlights": [
+        "Pages left, nights left and tonight's number update on their own",
+        "Goal pace: see if you're ahead or behind your 2027 goal",
+        "Stats fill themselves in: no charts to colour",
+        "Works on your phone in bed (free Google Sheets app)"
+      ],
+      "image": "/products/2027-reading-journal-google-sheets/cover.webp",
+      "gallery": [
+        "/products/2027-reading-journal-google-sheets/02.webp",
+        "/products/2027-reading-journal-google-sheets/03.webp",
+        "/products/2027-reading-journal-google-sheets/04.webp",
+        "/products/2027-reading-journal-google-sheets/05.webp",
+        "/products/2027-reading-journal-google-sheets/06.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4644388768/2027-reading-journal-google-sheets",
+      "etsyListingId": 4644388768,
+      "reminders": "reading-journal",
+      "featured": true,
+      "added": "2026-12-19"
+    },
+    {
       "slug": "2027-vision-board-kit-printable",
       "name": "2027 Vision Board Kit Printable",
       "subtitle": "Dream softly. Plan clearly. A cozy 2027 vision board kit with 12 board…",
@@ -32,6 +59,33 @@
       "etsyUrl": "https://www.etsy.com/listing/4644150072/2027-vision-board-kit-printable-vision",
       "etsyListingId": 4644150072,
       "reminders": "vision-board",
+      "featured": true,
+      "added": "2026-12-19"
+    },
+    {
+      "slug": "2027-workout-tracker-google-sheets",
+      "name": "2027 Workout Tracker Google Sheets",
+      "subtitle": "Know exactly what to lift next time.",
+      "category": "Planners",
+      "price": 6.99,
+      "blurb": "Know exactly what to lift next time. A 2027 workout tracker for Google Sheets and Excel that works out your next weight for you.",
+      "highlights": [
+        "Upper body +2.5 kg, lower body +5 kg (change it in Settings)",
+        "Personal bests are marked for you",
+        "Comeback mode: back after a break? Weights ease off 10% so you don't get hurt",
+        "Works on your phone at the gym (Google Sheets app)"
+      ],
+      "image": "/products/2027-workout-tracker-google-sheets/cover.webp",
+      "gallery": [
+        "/products/2027-workout-tracker-google-sheets/02.webp",
+        "/products/2027-workout-tracker-google-sheets/03.webp",
+        "/products/2027-workout-tracker-google-sheets/04.webp",
+        "/products/2027-workout-tracker-google-sheets/05.webp",
+        "/products/2027-workout-tracker-google-sheets/06.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4644367003/2027-workout-tracker-google-sheets",
+      "etsyListingId": 4644367003,
+      "reminders": "fitness-tracker",
       "featured": true,
       "added": "2026-12-19"
     },
@@ -288,7 +342,7 @@
       ],
       "etsyUrl": "https://www.etsy.com/listing/4641419943/kitchen-wall-art-set-of-8-printable",
       "etsyListingId": 4641419943,
-      "reminders": null,
+      "reminders": "kitchen-almanac",
       "featured": true,
       "added": "2026-12-16"
     },
