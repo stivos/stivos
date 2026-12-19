@@ -1,10 +1,10 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-19T22:21:59.493Z",
+  "syncedAt": "2026-12-19T22:33:47.012Z",
   "listings": {
     "4644388768": {
       "slug": "2027-reading-journal-google-sheets",
-      "updated": 1797718149,
+      "updated": 1797719043,
       "images": [
         {
           "listing_image_id": 9117838127,
@@ -34,7 +34,7 @@
     },
     "4644367003": {
       "slug": "2027-workout-tracker-google-sheets",
-      "updated": 1797718047,
+      "updated": 1797719088,
       "images": [
         {
           "listing_image_id": 9069740966,
@@ -64,7 +64,7 @@
     },
     "4644150072": {
       "slug": "2027-vision-board-kit-printable",
-      "updated": 1797697672,
+      "updated": 1797719094,
       "images": [
         {
           "listing_image_id": 9068331190,
@@ -98,7 +98,7 @@
     },
     "4643749547": {
       "slug": "no-spend-january",
-      "updated": 1797640167,
+      "updated": 1797719100,
       "images": [
         {
           "listing_image_id": 9113178409,
@@ -132,7 +132,7 @@
     },
     "4643742511": {
       "slug": "habit-tracker-2027",
-      "updated": 1797638362,
+      "updated": 1797719107,
       "images": [
         {
           "listing_image_id": 9065310004,
@@ -166,7 +166,7 @@
     },
     "4643726528": {
       "slug": "new-year-reset-kit",
-      "updated": 1797638401,
+      "updated": 1797719115,
       "images": [
         {
           "listing_image_id": 9113080429,
@@ -200,7 +200,7 @@
     },
     "4642994304": {
       "slug": "night-shift-2027-planner",
-      "updated": 1797556465,
+      "updated": 1797719120,
       "images": [
         {
           "listing_image_id": 9107829863,
@@ -242,7 +242,7 @@
     },
     "4642933785": {
       "slug": "bill-runway-budget-planner",
-      "updated": 1797549220,
+      "updated": 1797719034,
       "images": [
         {
           "listing_image_id": 9059404580,
@@ -276,7 +276,7 @@
     },
     "4642873920": {
       "slug": "home-reset-cleaning-planner",
-      "updated": 1797544195,
+      "updated": 1797719128,
       "images": [
         {
           "listing_image_id": 9059211208,
@@ -314,10 +314,10 @@
     },
     "4642215240": {
       "slug": "tax-season-organizer",
-      "updated": 1797474364,
+      "updated": 1797719206,
       "images": [
         {
-          "listing_image_id": 9102143301,
+          "listing_image_id": 9117910309,
           "file": "cover.webp"
         },
         {
@@ -348,7 +348,7 @@
     },
     "4641419943": {
       "slug": "kitchen-almanac",
-      "updated": 1797717916,
+      "updated": 1797719050,
       "images": [
         {
           "listing_image_id": 9096382181,
@@ -390,7 +390,7 @@
     },
     "4641374565": {
       "slug": "softer-days-journal",
-      "updated": 1797718114,
+      "updated": 1797719072,
       "images": [
         {
           "listing_image_id": 9117834591,
@@ -420,7 +420,7 @@
     },
     "4641319612": {
       "slug": "steady-adhd-planner",
-      "updated": 1797718130,
+      "updated": 1797719153,
       "images": [
         {
           "listing_image_id": 9117836603,
