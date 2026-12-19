@@ -59,6 +59,25 @@ export function formatPrice(price: number): string {
   }).format(price);
 }
 
+export function cardLine(product: Pick<Product, 'name' | 'subtitle' | 'blurb'>): string {
+  const source = (product.blurb || product.subtitle || product.name).replace(/…+$/g, '').trim();
+  const sentences = source
+    .split(/(?<=[.!?])\s+/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+  let line = '';
+  for (const sentence of sentences) {
+    const next = line ? `${line} ${sentence}` : sentence;
+    if (line && next.length > 78) break;
+    line = next;
+    if (line.length >= 28) break;
+  }
+  if (line.length > 78) {
+    line = line.slice(0, 77).replace(/\s+\S*$/, '').trim();
+  }
+  return line || product.name;
+}
+
 export function featuredProduct(): Product {
   return products.find((product) => product.featured) ?? products[0];
 }

@@ -1,5 +1,5 @@
 ---
-import { buyUrl, formatPrice, type Product } from '../lib/catalog';
+import { buyUrl, cardLine, formatPrice, type Product } from '../lib/catalog';
 import { sizes } from '../lib/images';
 import Img from './Img.astro';
 
@@ -9,18 +9,19 @@ interface Props {
 
 const { product } = Astro.props;
 const href = `/products/${product.slug}/`;
+const line = cardLine(product);
 ---
 
 <li class="card" data-category={product.category}>
   <article>
     <div class="card-media">
-      <Img src={product.image} alt={product.name} sizes={sizes.card} crop="card" />
+      <Img src={product.image} alt={product.name} sizes={sizes.card} />
     </div>
     <p class="eyebrow">{product.category}</p>
     <h3>
       <a href={href}>
         {product.name}
-        <span>{product.subtitle}</span>
+        {line !== product.name && <span>{line}</span>}
       </a>
     </h3>
     <div class="card-meta">
