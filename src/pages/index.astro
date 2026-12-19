@@ -3,13 +3,14 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import ProductCard from '../components/ProductCard.astro';
 import Img from '../components/Img.astro';
-import { categories, featuredProduct, formatPrice, products, shop } from '../lib/catalog';
+import { cardLine, categories, featuredProduct, formatPrice, products, shop } from '../lib/catalog';
 import { optimizedImage, sizes } from '../lib/images';
 
 await getCollection('products');
 
 const hero = featuredProduct();
 const heroImage = optimizedImage(hero.image);
+const heroLine = cardLine(hero);
 const description =
   'Original digital planners, journals and printable wall art for calm, organized living. Instant download on Etsy.';
 ---
@@ -49,7 +50,7 @@ const description =
           <span class="hero-caption-copy">
             <span class="eyebrow">{hero.category}</span>
             <span class="hero-name">{hero.name}</span>
-            <span class="hero-sub">{hero.subtitle}</span>
+            <span class="hero-sub">{heroLine}</span>
           </span>
           <span class="hero-price">{formatPrice(hero.price)}</span>
         </span>
