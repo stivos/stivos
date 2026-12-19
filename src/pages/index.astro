@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import ProductCard from '../components/ProductCard.astro';
 import Img from '../components/Img.astro';
-import { categories, featuredProduct, products, shop } from '../lib/catalog';
+import { categories, featuredProduct, formatPrice, products, shop } from '../lib/catalog';
 import { optimizedImage, sizes } from '../lib/images';
 
 await getCollection('products');
@@ -45,18 +45,25 @@ const description =
       </div>
       <a class="hero-figure" href={`/products/${hero.slug}/`}>
         <Img src={hero.image} alt={hero.name} sizes={sizes.hero} priority />
+        <span class="hero-caption">
+          <span class="hero-caption-copy">
+            <span class="eyebrow">{hero.category}</span>
+            <span class="hero-name">{hero.name}</span>
+            <span class="hero-sub">{hero.subtitle}</span>
+          </span>
+          <span class="hero-price">{formatPrice(hero.price)}</span>
+        </span>
       </a>
     </div>
   </section>
 
-  <ul class="cats" aria-label="Categories">
-    {categories.map((category) => <li>{category}</li>)}
-  </ul>
-
-  <section class="section" id="shop">
+  <section class="section shop" id="shop">
     <div class="wrap">
       <div class="section-head">
-        <h2>Shop</h2>
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2>Shop</h2>
+        </div>
         <div class="filters" role="group" aria-label="Filter by category" data-filters>
           <button type="button" data-filter="all" aria-pressed="true">All</button>
           {
@@ -69,7 +76,7 @@ const description =
         </div>
       </div>
       <p class="sr-only" aria-live="polite" data-filter-status></p>
-      <ul class="grid" data-reveal>
+      <ul class="grid" data-reveal data-shop-grid>
         {products.map((product) => <ProductCard product={product} />)}
       </ul>
     </div>
@@ -77,19 +84,23 @@ const description =
 
   <section class="why" id="why" aria-labelledby="why-title" data-reveal>
     <div class="wrap">
-      <h2 id="why-title">Why Stivos</h2>
+      <p class="eyebrow">How it works</p>
+      <h2 id="why-title">Why <em>Stivos</em></h2>
       <div class="why-grid">
         <div>
-          <h3>Your own originals</h3>
-          <p>Every design is made in-house, never a resold template.</p>
+          <p class="why-index">01</p>
+          <h3>Made for real life</h3>
+          <p>Planners that fit how you actually plan, not generic fill-in pages.</p>
         </div>
         <div>
+          <p class="why-index">02</p>
           <h3>Instant download</h3>
           <p>Files arrive right after checkout.</p>
         </div>
         <div>
-          <h3>Reminders built in</h3>
-          <p>Planners add gentle reminders to Google & Apple Calendar.</p>
+          <p class="why-index">03</p>
+          <h3>Use it your way</h3>
+          <p>iPad, tablet, or print. Digital when you want it, paper when you don't.</p>
         </div>
       </div>
     </div>
@@ -97,9 +108,12 @@ const description =
 
   <section class="section about" id="about" data-reveal>
     <div class="wrap about-grid">
-      <img src="/brand/smiley.png" alt="" width="88" height="88" />
+      <img src="/brand/smiley.png" alt="" width="72" height="72" />
       <div>
-        <h2>Made for <em>calmer</em> days</h2>
+        <p class="eyebrow">The studio</p>
+        <h2>
+          Made for <em>calmer</em> days<span class="sr-only">.</span>
+        </h2>
         <p>
           Stivos makes planners, journals and printables that help you feel on top of things without
           the overwhelm. Every design is my own, made in a clean, quiet style that looks good on your

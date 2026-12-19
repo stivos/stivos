@@ -1,7 +1,8 @@
 ---
 import { shop } from '../lib/catalog';
 
-const remindersCurrent = Astro.url.pathname.startsWith('/reminders');
+const path = Astro.url.pathname;
+const shopCurrent = path === '/';
 ---
 
 <header class="site-header">
@@ -12,11 +13,9 @@ const remindersCurrent = Astro.url.pathname.startsWith('/reminders');
 
     <nav class="nav-desktop" aria-label="Primary">
       <ul>
-        <li><a href="/#shop">Shop</a></li>
+        <li><a href="/#shop" aria-current={shopCurrent ? 'page' : undefined}>Shop</a></li>
+        <li><a href="/#why">Why</a></li>
         <li><a href="/#about">About</a></li>
-        <li>
-          <a href="/reminders/" aria-current={remindersCurrent ? 'page' : undefined}>Reminders help</a>
-        </li>
         <li>
           <a class="ext" href={shop.etsyShopUrl} rel="noopener">
             Etsy shop
@@ -34,9 +33,9 @@ const remindersCurrent = Astro.url.pathname.startsWith('/reminders');
         <span class="when-open">Close</span>
       </summary>
       <nav aria-label="Primary">
-        <a href="/#shop">Shop</a>
+        <a href="/#shop" aria-current={shopCurrent ? 'page' : undefined}>Shop</a>
+        <a href="/#why">Why</a>
         <a href="/#about">About</a>
-        <a href="/reminders/" aria-current={remindersCurrent ? 'page' : undefined}>Reminders help</a>
         <a class="ext" href={shop.etsyShopUrl} rel="noopener">
           Etsy shop
           <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false">

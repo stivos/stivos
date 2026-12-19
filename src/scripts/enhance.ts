@@ -24,7 +24,7 @@ function initFilters(): void {
   if (!bar) return;
 
   const buttons = [...bar.querySelectorAll<HTMLButtonElement>('[data-filter]')];
-  const cards = [...document.querySelectorAll<HTMLElement>('[data-category]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-shop-grid] [data-category]')];
   const status = document.querySelector<HTMLElement>('[data-filter-status]');
 
   const apply = (filter: string) => {
