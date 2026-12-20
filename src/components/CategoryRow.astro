@@ -1,0 +1,14 @@
+---
+import { shopCategories } from '../lib/catalog';
+---
+
+<nav class="cats" aria-label="Categories">
+  {
+    shopCategories.map((category, index) => (
+      <>
+        {index > 0 && <span class="nav-dot" aria-hidden="true"></span>}
+        <a href={`/shop/${category.slug}/`}>{category.name}</a>
+      </>
+    ))
+  }
+</nav>

@@ -1,0 +1,24 @@
+---
+import { shopCategories } from '../lib/catalog';
+
+interface Props {
+  current?: string | null;
+}
+
+const { current = null } = Astro.props;
+---
+
+<nav class="filters" aria-label="Filter by category" data-filters>
+  <a href="/#shop" data-filter="all" aria-current={current ? undefined : 'page'}>All</a>
+  {
+    shopCategories.map((category) => (
+      <a
+        href={`/shop/${category.slug}/`}
+        data-filter={category.slug}
+        aria-current={current === category.slug ? 'page' : undefined}
+      >
+        {category.name}
+      </a>
+    ))
+  }
+</nav>

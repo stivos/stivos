@@ -31,10 +31,33 @@ export const shop: Shop = catalog.shop;
 
 export const products: Product[] = catalog.products;
 
-export const categories: string[] = products.reduce<string[]>((list, product) => {
-  if (!list.includes(product.category)) list.push(product.category);
-  return list;
-}, []);
+export const shopCategories = [
+  { name: 'Planners', slug: 'planners' },
+  { name: 'Journals', slug: 'journals' },
+  { name: 'Trackers', slug: 'trackers' },
+  { name: 'Home Prints', slug: 'home-prints' },
+] as const;
+
+export type ShopCategory = (typeof shopCategories)[number];
+export type ShopCategorySlug = ShopCategory['slug'];
+
+export const categories: string[] = shopCategories.map((category) => category.name);
+
+export function categorySlug(name: string): string {
+  return name
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+export function categoryBySlug(slug: string): ShopCategory | undefined {
+  return shopCategories.find((category) => category.slug === slug);
+}
+
+export function productsInCategory(name: string): Product[] {
+  return products.filter((product) => product.category === name);
+}
 
 export function buyUrl(product: Pick<Product, 'etsyUrl'>): string {
   const listing = product.etsyUrl.trim();

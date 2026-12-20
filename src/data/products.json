@@ -8,10 +8,62 @@
   },
   "products": [
     {
+      "slug": "coffee-bar-sign-printable",
+      "name": "Coffee Bar Sign Printable",
+      "subtitle": "Every home has a corner where the good coffee happens.",
+      "category": "Home Prints",
+      "price": 3.49,
+      "blurb": "Every home has a corner where the good coffee happens. A striped café awning over a round espresso-brown sign, in soft blush and cream: \"the corner ESPRESSO BAR. Pull a shot, pull up a chair.\"",
+      "highlights": [
+        "2x3 ratio: 4x6, 8x12, 12x18, 16x24, 20x30, 24x36 in",
+        "3x4 ratio: 6x8, 9x12, 12x16, 18x24 in",
+        "4x5 ratio: 8x10, 16x20 in",
+        "11x14 in"
+      ],
+      "image": "/products/coffee-bar-sign-printable/cover.webp",
+      "gallery": [
+        "/products/coffee-bar-sign-printable/02.webp",
+        "/products/coffee-bar-sign-printable/03.webp",
+        "/products/coffee-bar-sign-printable/04.webp",
+        "/products/coffee-bar-sign-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4644573057/coffee-bar-sign-printable-espresso-bar",
+      "etsyListingId": 4644573057,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "laundry-room-wall-art-printable",
+      "name": "Laundry Room Wall Art Printable",
+      "subtitle": "A care label for your whole household.",
+      "category": "Home Prints",
+      "price": 3.49,
+      "blurb": "A care label for your whole household. \"100% lived in.\" in big olive type on a soft linen label, with real laundry care lines and one honest one: \"Don't iron the small stuff.\"",
+      "highlights": [
+        "2x3 ratio: 4x6, 8x12, 12x18, 16x24, 20x30, 24x36 in",
+        "3x4 ratio: 6x8, 9x12, 12x16, 18x24 in",
+        "4x5 ratio: 8x10, 16x20 in",
+        "11x14 in"
+      ],
+      "image": "/products/laundry-room-wall-art-printable/cover.webp",
+      "gallery": [
+        "/products/laundry-room-wall-art-printable/02.webp",
+        "/products/laundry-room-wall-art-printable/03.webp",
+        "/products/laundry-room-wall-art-printable/04.webp",
+        "/products/laundry-room-wall-art-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4644562402/laundry-room-wall-art-printable-funny",
+      "etsyListingId": 4644562402,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-20"
+    },
+    {
       "slug": "2027-reading-journal-google-sheets",
       "name": "2027 Reading Journal Google Sheets",
       "subtitle": "Finish the books you start. A 2027 reading journal that tells you how many…",
-      "category": "Planners",
+      "category": "Journals",
       "price": 6.99,
       "blurb": "Finish the books you start. A 2027 reading journal that tells you how many pages to read tonight.",
       "highlights": [
@@ -38,7 +90,7 @@
       "slug": "2027-vision-board-kit-printable",
       "name": "2027 Vision Board Kit Printable",
       "subtitle": "Dream softly. Plan clearly. A cozy 2027 vision board kit with 12 board…",
-      "category": "Planners",
+      "category": "Journals",
       "price": 6.99,
       "blurb": "Dream softly. Plan clearly. A cozy 2027 vision board kit with 12 board layouts, 600 words to cut out, and a 90-day plan for every dream.",
       "highlights": [
@@ -66,7 +118,7 @@
       "slug": "2027-workout-tracker-google-sheets",
       "name": "2027 Workout Tracker Google Sheets",
       "subtitle": "Know exactly what to lift next time.",
-      "category": "Planners",
+      "category": "Trackers",
       "price": 6.99,
       "blurb": "Know exactly what to lift next time. A 2027 workout tracker for Google Sheets and Excel that works out your next weight for you.",
       "highlights": [
@@ -123,7 +175,7 @@
       "slug": "habit-tracker-2027",
       "name": "2027 Habit Tracker PDF + Excel Google Sheets",
       "subtitle": "365 days, one square at a time.",
-      "category": "Planners",
+      "category": "Trackers",
       "price": 6.99,
       "blurb": "365 days, one square at a time. A 2027 habit tracker where every habit gets its whole year on one page, plus an Excel and Google Sheets version that counts your streaks for you.",
       "highlights": [
@@ -179,7 +231,7 @@
       "slug": "no-spend-january",
       "name": "No Spend Challenge January 2027",
       "subtitle": "Buy nothing for 31 days. Watch the $0 days add up.",
-      "category": "Planners",
+      "category": "Trackers",
       "price": 5.99,
       "blurb": "Buy nothing for 31 days. Watch the $0 days add up. A no-spend January challenge with a fill-it-red calendar, a 48-hour want list and a spreadsheet that counts for you.",
       "highlights": [
@@ -207,7 +259,7 @@
       "slug": "bill-runway-budget-planner",
       "name": "Bill Tracker & Budget Planner App 2027",
       "subtitle": "Know which paycheck pays the rent.",
-      "category": "Planners",
+      "category": "Trackers",
       "price": 14.99,
       "blurb": "Know which paycheck pays the rent. The Bill Runway is a budget planner and bill tracker that works as a real app in your browser, not a PDF. It shows your balance after every payday and bill, so tight weeks never surprise you.",
       "highlights": [
@@ -350,7 +402,7 @@
       "slug": "softer-days-journal",
       "name": "Self Care Journal with Google & Apple Calendar Reminders",
       "subtitle": "Notice. Breathe. Be kind to you.",
-      "category": "Wellness",
+      "category": "Journals",
       "price": 6.99,
       "blurb": "Notice. Breathe. Be kind to you.",
       "highlights": [

@@ -1,0 +1,65 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import ShopFilters from '../../components/ShopFilters.astro';
+import {
+  categorySlug,
+  products,
+  productsInCategory,
+  shopCategories,
+  type ShopCategory,
+} from '../../lib/catalog';
+
+export async function getStaticPaths() {
+  await getCollection('products');
+  return shopCategories.map((category) => ({
+    params: { category: category.slug },
+    props: { category },
+  }));
+}
+
+interface Props {
+  category: ShopCategory;
+}
+
+const { category } = Astro.props;
+const visible = productsInCategory(category.name);
+const description = `${category.name} from Stivos. Original digital downloads for calm, organized living.`;
+---
+
+<Base
+  title={`${category.name} | Stivos`}
+  description={description}
+  image="/og/og-default.jpg"
+  imageAlt="Stivos. Calm, organized living."
+  imageWidth={1200}
+  imageHeight={630}
+>
+  <section class="section shop" id="shop">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2>{category.name}</h2>
+        </div>
+        <ShopFilters current={category.slug} />
+      </div>
+      <p class="sr-only" aria-live="polite" data-filter-status></p>
+      {
+        visible.length === 0 && (
+          <p class="shop-empty" data-shop-empty>
+            Nothing in {category.name} yet.
+          </p>
+        )
+      }
+      <ul class="grid" data-reveal data-shop-grid>
+        {
+          products.map((product) => (
+            <ProductCard product={product} hidden={categorySlug(product.category) !== category.slug} />
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+</Base>

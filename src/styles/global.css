@@ -192,8 +192,18 @@ h2 em {
   gap: 4px;
 }
 
+.nav-dot {
+  width: 4px;
+  height: 4px;
+  margin: 0 8px;
+  border-radius: 50%;
+  background: var(--orange);
+  flex: none;
+}
+
 .nav-desktop a,
-.nav-mobile a {
+.nav-mobile a,
+.cats a {
   text-decoration: none;
   font-size: 14px;
   font-weight: 500;
@@ -288,6 +298,29 @@ h2 em {
 
 .nav-mobile a:last-child {
   border-bottom: 0;
+}
+
+.cats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 0;
+  margin: 0;
+  padding: 22px 24px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.cats a {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.cats a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
 }
 
 .hero {
@@ -468,8 +501,10 @@ a.btn {
   gap: 8px;
 }
 
-.filters button {
-  appearance: none;
+.filters a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid var(--line);
   background: transparent;
   border-radius: 999px;
@@ -479,17 +514,22 @@ a.btn {
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  cursor: pointer;
+  text-decoration: none;
 }
 
-.filters button:hover {
+.filters a:hover {
   border-color: var(--ink);
 }
 
-.filters button[aria-pressed="true"] {
+.filters a[aria-current="page"] {
   background: var(--ink);
   border-color: var(--ink);
   color: var(--white);
+}
+
+.shop-empty {
+  margin: 0 0 28px;
+  color: var(--muted);
 }
 
 .grid {

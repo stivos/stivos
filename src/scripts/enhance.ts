@@ -19,17 +19,26 @@ function initMenu(): void {
   });
 }
 
+function filterFromPath(pathname: string): string {
+  const match = pathname.match(/^\/shop\/([^/]+)\/?$/);
+  return match?.[1] || 'all';
+}
+
 function initFilters(): void {
   const bar = document.querySelector<HTMLElement>('[data-filters]');
   if (!bar) return;
 
-  const buttons = [...bar.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  const links = [...bar.querySelectorAll<HTMLAnchorElement>('[data-filter]')];
   const cards = [...document.querySelectorAll<HTMLElement>('[data-shop-grid] [data-category]')];
   const status = document.querySelector<HTMLElement>('[data-filter-status]');
+  const empty = document.querySelector<HTMLElement>('[data-shop-empty]');
+  const heading = document.querySelector<HTMLElement>('.shop h2');
 
   const apply = (filter: string) => {
-    buttons.forEach((button) => {
-      button.setAttribute('aria-pressed', String((button.dataset.filter ?? 'all') === filter));
+    links.forEach((link) => {
+      const active = (link.dataset.filter ?? 'all') === filter;
+      if (active) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
     });
     let count = 0;
     cards.forEach((card) => {
@@ -37,15 +46,33 @@ function initFilters(): void {
       card.hidden = !show;
       if (show) count += 1;
     });
+    const label = links.find((link) => (link.dataset.filter ?? 'all') === filter)?.textContent?.trim();
+    if (heading && label) heading.textContent = filter === 'all' ? 'Shop' : label;
+    if (empty) empty.hidden = count > 0;
     if (status) {
       status.textContent =
-        filter === 'all' ? `Showing all ${count} products` : `Showing ${count} in ${filter}`;
+        filter === 'all' ? `Showing all ${count} products` : `Showing ${count} in ${label || filter}`;
     }
   };
 
-  buttons.forEach((button) => {
-    button.addEventListener('click', () => apply(button.dataset.filter ?? 'all'));
+  links.forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+        return;
+      }
+      event.preventDefault();
+      const filter = link.dataset.filter ?? 'all';
+      const url = filter === 'all' ? '/#shop' : `/shop/${filter}/`;
+      history.pushState({ filter }, '', url);
+      apply(filter);
+    });
   });
+
+  window.addEventListener('popstate', () => {
+    apply(filterFromPath(window.location.pathname));
+  });
+
+  apply(filterFromPath(window.location.pathname));
 }
 
 function initReveal(): void {

@@ -37,5 +37,5 @@ Never stretch the logo, recolor the smiley, or put the black logo on dark.
 
 ## Look
 - Editorial, quiet, lots of white space, thin hairlines, sharp photos. Feels like a small design studio, not a template.
-- The orange smiley dot is used as a period or a bullet, like on the banner and category row ("PLANNERS · TRACKERS · WELLNESS · HOME PRINTS").
+- The orange smiley dot is used as a period or a bullet, like on the banner and category row ("PLANNERS · JOURNALS · TRACKERS · HOME PRINTS").
 - No gradients, no drop shadows heavier than a whisper, no rounded "bubbly" cards, no stock illustrations.

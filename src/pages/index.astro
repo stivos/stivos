@@ -1,9 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import CategoryRow from '../components/CategoryRow.astro';
 import ProductCard from '../components/ProductCard.astro';
+import ShopFilters from '../components/ShopFilters.astro';
 import Img from '../components/Img.astro';
-import { cardLine, categories, featuredProduct, formatPrice, products, shop } from '../lib/catalog';
+import { cardLine, featuredProduct, formatPrice, products, shop } from '../lib/catalog';
 import { optimizedImage, sizes } from '../lib/images';
 
 await getCollection('products');
@@ -58,6 +60,8 @@ const description =
     </div>
   </section>
 
+  <CategoryRow />
+
   <section class="section shop" id="shop">
     <div class="wrap">
       <div class="section-head">
@@ -65,16 +69,7 @@ const description =
           <p class="eyebrow">The collection</p>
           <h2>Shop</h2>
         </div>
-        <div class="filters" role="group" aria-label="Filter by category" data-filters>
-          <button type="button" data-filter="all" aria-pressed="true">All</button>
-          {
-            categories.map((category) => (
-              <button type="button" data-filter={category} aria-pressed="false">
-                {category}
-              </button>
-            ))
-          }
-        </div>
+        <ShopFilters />
       </div>
       <p class="sr-only" aria-live="polite" data-filter-status></p>
       <ul class="grid" data-reveal data-shop-grid>

@@ -56,7 +56,7 @@ for (const listing of listings) {
     slug,
     name: copy.name,
     subtitle: copy.subtitle,
-    category: listingCategory(listing, previous, sectionNames),
+    category: listingCategory(listing, sectionNames),
     price: listingPrice(listing),
     blurb: copy.blurb,
     highlights: copy.highlights,
@@ -221,14 +221,29 @@ function previousMatchScore(listing, product) {
   return score;
 }
 
-function listingCategory(listing, previous, sectionNames) {
-  const section = sectionNames.get(listing.shop_section_id);
-  if (section) return section;
-  if (previous?.category) return previous.category;
+function listingCategory(listing, sectionNames) {
+  const sectionId = listing.shop_section_id;
+  const section = sectionId == null ? null : sectionNames.get(sectionId);
+  if (section === 'Home Prints' || section === 'Journals' || section === 'Trackers') {
+    return section;
+  }
 
-  const text = normalize(`${listing.title} ${(listing.tags || []).join(' ')}`);
-  if (/(wall art|printable print|poster|kitchen almanac|bar cart)/.test(text)) return 'Home Prints';
-  if (/(journal|mood tracker|self care)/.test(text)) return 'Wellness';
+  const lead = normalize(cleanText(listing.title).split(',')[0]);
+  if (/\bjournals?\b/.test(lead)) return 'Journals';
+  if (/\btrackers?\b/.test(lead)) return 'Trackers';
+
+  if (section === 'Planners') return 'Planners';
+
+  if (!section) {
+    console.warn(
+      `Listing ${listing.listing_id} (${listing.title || 'untitled'}) has no shop section; using Planners`,
+    );
+    return 'Planners';
+  }
+
+  console.warn(
+    `Listing ${listing.listing_id} (${listing.title || 'untitled'}) is in "${section}"; using Planners`,
+  );
   return 'Planners';
 }
 

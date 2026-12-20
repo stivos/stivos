@@ -1,18 +1,19 @@
 ---
-import { buyUrl, cardLine, formatPrice, type Product } from '../lib/catalog';
+import { buyUrl, cardLine, categorySlug, formatPrice, type Product } from '../lib/catalog';
 import { sizes } from '../lib/images';
 import Img from './Img.astro';
 
 interface Props {
   product: Product;
+  hidden?: boolean;
 }
 
-const { product } = Astro.props;
+const { product, hidden = false } = Astro.props;
 const href = `/products/${product.slug}/`;
 const line = cardLine(product);
 ---
 
-<li class="card" data-category={product.category}>
+<li class="card" data-category={categorySlug(product.category)} hidden={hidden}>
   <article>
     <div class="card-media">
       <Img src={product.image} alt={product.name} sizes={sizes.card} />
