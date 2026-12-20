@@ -34,6 +34,58 @@
       "added": "2026-12-20"
     },
     {
+      "slug": "entryway-wall-art-printable",
+      "name": "Entryway Wall Art Printable",
+      "subtitle": "The little routine at the front door, made into art.",
+      "category": "Home Prints",
+      "price": 3.49,
+      "blurb": "The little routine at the front door, made into art. Keys, coat, shoes, and exhale. Bold ink letters with small italic notes (\"on the hook\", \"on the peg\", \"by the door\"), a script \"exhale\" in warm persimmon, and a classic double-line…",
+      "highlights": [
+        "2x3 ratio: 4x6, 8x12, 12x18, 16x24, 20x30, 24x36 in",
+        "3x4 ratio: 6x8, 9x12, 12x16, 18x24 in",
+        "4x5 ratio: 8x10, 16x20 in",
+        "11x14 in"
+      ],
+      "image": "/products/entryway-wall-art-printable/cover.webp",
+      "gallery": [
+        "/products/entryway-wall-art-printable/02.webp",
+        "/products/entryway-wall-art-printable/03.webp",
+        "/products/entryway-wall-art-printable/04.webp",
+        "/products/entryway-wall-art-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4644863311/entryway-wall-art-printable-welcome-home",
+      "etsyListingId": 4644863311,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "kitchen-wall-art-printable",
+      "name": "Kitchen Wall Art Printable",
+      "subtitle": "Every good kitchen has something on the stove.",
+      "category": "Home Prints",
+      "price": 3.49,
+      "blurb": "Every good kitchen has something on the stove. A hand-drawn red pot simmering away, with fresh lemons on the counter, in tomato red, navy and lemon yellow on warm cream: \"something good is simmering. The kitchen is open. Pull up a chair.\"",
+      "highlights": [
+        "2x3 ratio: 4x6, 8x12, 12x18, 16x24, 20x30, 24x36 in",
+        "3x4 ratio: 6x8, 9x12, 12x16, 18x24 in",
+        "4x5 ratio: 8x10, 16x20 in",
+        "11x14 in"
+      ],
+      "image": "/products/kitchen-wall-art-printable/cover.webp",
+      "gallery": [
+        "/products/kitchen-wall-art-printable/02.webp",
+        "/products/kitchen-wall-art-printable/03.webp",
+        "/products/kitchen-wall-art-printable/04.webp",
+        "/products/kitchen-wall-art-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4644878247/kitchen-wall-art-printable-something",
+      "etsyListingId": 4644878247,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-20"
+    },
+    {
       "slug": "laundry-room-wall-art-printable",
       "name": "Laundry Room Wall Art Printable",
       "subtitle": "A care label for your whole household.",
@@ -56,6 +108,32 @@
       "etsyUrl": "https://www.etsy.com/listing/4644562402/laundry-room-wall-art-printable-funny",
       "etsyListingId": 4644562402,
       "reminders": null,
+      "featured": true,
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "sleep-journal-printable",
+      "name": "Sleep Journal Printable",
+      "subtitle": "Up at 6:30? Lights out at 10:45.",
+      "category": "Journals",
+      "price": 5.99,
+      "blurb": "Up at 6:30? Lights out at 10:45. A sleep journal that plans tonight's wind-down from the time you wake up.",
+      "highlights": [
+        "Lamp hour: screens off (every night, 9:45 pm)",
+        "Log last night (every morning, 7 am)",
+        "Sunday look-back (Sundays, 7 pm)",
+        "Change one time and the whole evening moves with it"
+      ],
+      "image": "/products/sleep-journal-printable/cover.webp",
+      "gallery": [
+        "/products/sleep-journal-printable/02.webp",
+        "/products/sleep-journal-printable/03.webp",
+        "/products/sleep-journal-printable/04.webp",
+        "/products/sleep-journal-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4644889775/sleep-journal-printable-wind-down",
+      "etsyListingId": 4644889775,
+      "reminders": "sleep-journal",
       "featured": true,
       "added": "2026-12-20"
     },
