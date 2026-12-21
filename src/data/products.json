@@ -8,6 +8,137 @@
   },
   "products": [
     {
+      "slug": "5-year-memory-journal",
+      "name": "5 Year Memory Journal",
+      "subtitle": "What were you doing on this day last year?",
+      "category": "Journals",
+      "price": 5.99,
+      "blurb": "What were you doing on this day last year? A one-line-a-day journal: the same date across five years on one page, so you read last year's line before you write today's.",
+      "highlights": [
+        "One line for today (every night, 9:00 PM)",
+        "Undated (\"20__\"): start any day of the year",
+        "Typewriter-style date stamp on every page",
+        "Writing lines sized for handwriting and Apple Pencil"
+      ],
+      "image": "/products/5-year-memory-journal/cover.webp",
+      "gallery": [
+        "/products/5-year-memory-journal/02.webp",
+        "/products/5-year-memory-journal/03.webp",
+        "/products/5-year-memory-journal/04.webp",
+        "/products/5-year-memory-journal/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4645503391/5-year-memory-journal-one-line-a-day",
+      "etsyListingId": 4645503391,
+      "reminders": "five-year-memory-journal",
+      "featured": true,
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "anxiety-workbook-printable",
+      "name": "Anxiety Workbook Printable",
+      "subtitle": "When it gets loud, start on page one.",
+      "category": "Planners",
+      "price": 6.99,
+      "blurb": "When it gets loud, start on page one. An anxiety workbook that sends you to the right 2-minute tool for what you feel right now.",
+      "highlights": [
+        "Today: your go-to tool, hardest day and time, top trigger",
+        "Log: 10 seconds per moment (feeling before and after, tool used)",
+        "Patterns: ranks your tools by how much they help",
+        "Settings: rename tools and triggers"
+      ],
+      "image": "/products/anxiety-workbook-printable/cover.webp",
+      "gallery": [
+        "/products/anxiety-workbook-printable/02.webp",
+        "/products/anxiety-workbook-printable/03.webp",
+        "/products/anxiety-workbook-printable/04.webp",
+        "/products/anxiety-workbook-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4645126334/anxiety-workbook-printable-anxiety",
+      "etsyListingId": 4645126334,
+      "reminders": "anxiety-workbook",
+      "featured": true,
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "debt-payoff-tracker",
+      "name": "Debt Payoff Tracker",
+      "subtitle": "When will you be debt-free? This tells you.",
+      "category": "Trackers",
+      "price": 5.99,
+      "blurb": "When will you be debt-free? This tells you. A debt payoff tracker where the payoff date is the hero, and it moves closer every time you log a payment.",
+      "highlights": [
+        "My Debts: up to 8 debts (balance, APR, minimum, due day)",
+        "Snowball vs Avalanche: two payoff dates, side by side",
+        "Payment Log: balances and payoff date update as you go",
+        "Progress chart"
+      ],
+      "image": "/products/debt-payoff-tracker/cover.webp",
+      "gallery": [
+        "/products/debt-payoff-tracker/02.webp",
+        "/products/debt-payoff-tracker/03.webp",
+        "/products/debt-payoff-tracker/04.webp",
+        "/products/debt-payoff-tracker/05.webp",
+        "/products/debt-payoff-tracker/06.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4645467898/debt-payoff-tracker-debt-snowball",
+      "etsyListingId": 4645467898,
+      "reminders": "debt-payoff-tracker",
+      "featured": true,
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "kitchen-conversion-chart-printable",
+      "name": "Kitchen Conversion Chart Printable",
+      "subtitle": "Cups to grams, without your phone.",
+      "category": "Home Prints",
+      "price": 3.49,
+      "blurb": "Cups to grams, without your phone. A kitchen conversion chart in terracotta and warm cream, with big numbers you can read from across the kitchen.",
+      "highlights": [
+        "2x3 ratio: 4x6, 8x12, 12x18, 16x24, 24x36 in",
+        "3x4 ratio: 6x8, 9x12, 12x16, 18x24 in",
+        "4x5 ratio: 4x5, 8x10, 16x20 in",
+        "11x14 in"
+      ],
+      "image": "/products/kitchen-conversion-chart-printable/cover.webp",
+      "gallery": [
+        "/products/kitchen-conversion-chart-printable/02.webp",
+        "/products/kitchen-conversion-chart-printable/03.webp",
+        "/products/kitchen-conversion-chart-printable/04.webp",
+        "/products/kitchen-conversion-chart-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4645508719/kitchen-conversion-chart-printable",
+      "etsyListingId": 4645508719,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "semester-planner-spring-2027",
+      "name": "Semester Planner Spring 2027",
+      "subtitle": "Every due date, before week one.",
+      "category": "Planners",
+      "price": 5.99,
+      "blurb": "Every due date, before week one. A Spring 2027 semester planner for iPad: enter your syllabus dates once and the whole semester maps itself.",
+      "highlights": [
+        "Syllabus: class, item, due date, weight",
+        "Semester map + \"due this week\" fill in by themselves",
+        "Exam countdown in days, updated every time you open it",
+        "Grade calculator: the score you need on the final"
+      ],
+      "image": "/products/semester-planner-spring-2027/cover.webp",
+      "gallery": [
+        "/products/semester-planner-spring-2027/02.webp",
+        "/products/semester-planner-spring-2027/03.webp",
+        "/products/semester-planner-spring-2027/04.webp",
+        "/products/semester-planner-spring-2027/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4645493249/semester-planner-spring-2027-student",
+      "etsyListingId": 4645493249,
+      "reminders": "spring-semester-planner",
+      "featured": true,
+      "added": "2026-12-21"
+    },
+    {
       "slug": "coffee-bar-sign-printable",
       "name": "Coffee Bar Sign Printable",
       "subtitle": "Every home has a corner where the good coffee happens.",

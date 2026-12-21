@@ -1,10 +1,144 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-20T17:53:43.394Z",
+  "syncedAt": "2026-12-21T19:48:57.314Z",
   "listings": {
+    "4645508719": {
+      "slug": "kitchen-conversion-chart-printable",
+      "updated": 1797870271,
+      "images": [
+        {
+          "listing_image_id": 9126092173,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9126092405,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9078265172,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9126092729,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9078265526,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4645503391": {
+      "slug": "5-year-memory-journal",
+      "updated": 1797870284,
+      "images": [
+        {
+          "listing_image_id": 9126053195,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9078225420,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9126053547,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9126053673,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9126053843,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4645493249": {
+      "slug": "semester-planner-spring-2027",
+      "updated": 1797868982,
+      "images": [
+        {
+          "listing_image_id": 9078158152,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9125986055,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9078158918,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9125986951,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9125987105,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4645467898": {
+      "slug": "debt-payoff-tracker",
+      "updated": 1797866905,
+      "images": [
+        {
+          "listing_image_id": 9078120380,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9125854691,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9125949375,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9078122060,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9078027978,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9125949187,
+          "file": "06.webp"
+        }
+      ]
+    },
+    "4645126334": {
+      "slug": "anxiety-workbook-printable",
+      "updated": 1797819213,
+      "images": [
+        {
+          "listing_image_id": 9075308088,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9123135657,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9123135825,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9075308474,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9123136095,
+          "file": "05.webp"
+        }
+      ]
+    },
     "4644889775": {
       "slug": "sleep-journal-printable",
-      "updated": 1797788780,
+      "updated": 1797792595,
       "images": [
         {
           "listing_image_id": 9073522752,
@@ -30,7 +164,7 @@
     },
     "4644878247": {
       "slug": "kitchen-wall-art-printable",
-      "updated": 1797788026,
+      "updated": 1797791579,
       "images": [
         {
           "listing_image_id": 9073439792,
@@ -56,7 +190,7 @@
     },
     "4644863311": {
       "slug": "entryway-wall-art-printable",
-      "updated": 1797786236,
+      "updated": 1797789846,
       "images": [
         {
           "listing_image_id": 9073313128,
@@ -134,7 +268,7 @@
     },
     "4644388768": {
       "slug": "2027-reading-journal-google-sheets",
-      "updated": 1797741854,
+      "updated": 1797870021,
       "images": [
         {
           "listing_image_id": 9117838127,
@@ -164,7 +298,7 @@
     },
     "4644367003": {
       "slug": "2027-workout-tracker-google-sheets",
-      "updated": 1797741879,
+      "updated": 1797870227,
       "images": [
         {
           "listing_image_id": 9069740966,
@@ -194,7 +328,7 @@
     },
     "4644150072": {
       "slug": "2027-vision-board-kit-printable",
-      "updated": 1797741863,
+      "updated": 1797869379,
       "images": [
         {
           "listing_image_id": 9068331190,
@@ -228,7 +362,7 @@
     },
     "4643749547": {
       "slug": "no-spend-january",
-      "updated": 1797741890,
+      "updated": 1797869912,
       "images": [
         {
           "listing_image_id": 9113178409,
@@ -262,7 +396,7 @@
     },
     "4643742511": {
       "slug": "habit-tracker-2027",
-      "updated": 1797741909,
+      "updated": 1797870576,
       "images": [
         {
           "listing_image_id": 9065310004,
@@ -296,7 +430,7 @@
     },
     "4643726528": {
       "slug": "new-year-reset-kit",
-      "updated": 1797719115,
+      "updated": 1797870547,
       "images": [
         {
           "listing_image_id": 9113080429,
@@ -330,7 +464,7 @@
     },
     "4642994304": {
       "slug": "night-shift-2027-planner",
-      "updated": 1797719120,
+      "updated": 1797870127,
       "images": [
         {
           "listing_image_id": 9107829863,
@@ -372,7 +506,7 @@
     },
     "4642933785": {
       "slug": "bill-runway-budget-planner",
-      "updated": 1797741899,
+      "updated": 1797869729,
       "images": [
         {
           "listing_image_id": 9059404580,
@@ -406,7 +540,7 @@
     },
     "4642873920": {
       "slug": "home-reset-cleaning-planner",
-      "updated": 1797719128,
+      "updated": 1797870587,
       "images": [
         {
           "listing_image_id": 9059211208,
@@ -444,7 +578,7 @@
     },
     "4642215240": {
       "slug": "tax-season-organizer",
-      "updated": 1797722291,
+      "updated": 1797869624,
       "images": [
         {
           "listing_image_id": 9117910309,
@@ -478,7 +612,7 @@
     },
     "4641419943": {
       "slug": "kitchen-almanac",
-      "updated": 1797721513,
+      "updated": 1797869627,
       "images": [
         {
           "listing_image_id": 9096382181,
@@ -520,7 +654,7 @@
     },
     "4641374565": {
       "slug": "softer-days-journal",
-      "updated": 1797741845,
+      "updated": 1797870098,
       "images": [
         {
           "listing_image_id": 9117834591,
@@ -550,7 +684,7 @@
     },
     "4641319612": {
       "slug": "steady-adhd-planner",
-      "updated": 1797721653,
+      "updated": 1797870124,
       "images": [
         {
           "listing_image_id": 9117836603,
