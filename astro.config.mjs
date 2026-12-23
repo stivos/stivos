@@ -11,9 +11,12 @@ if (optimized.status !== 0) {
 
 // Canonical URLs and the sitemap use this origin.
 export default defineConfig({
-  site: 'https://stivos.com',
+  site: 'https://stivos.vercel.app',
   output: 'static',
   trailingSlash: 'always',
+  redirects: {
+    '/shop/home-prints/': '/shop/wall-art/',
+  },
   integrations: [sitemap()],
   build: {
     format: 'directory',

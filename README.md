@@ -57,13 +57,13 @@ If the shop still shows the old products, the sync files are in place and the si
 
 ## Deploy
 
-Canonical URLs and the sitemap use `site` in `astro.config.mjs`, which is `https://stivos.com`. Change it only if the domain changes.
+Canonical URLs and the sitemap use `site` in `astro.config.mjs`, which is `https://stivos.vercel.app`. Change it only if the site moves to another address.
 
 Vercel serves the static build with no extra configuration. Build command: `npm run build`. Output directory: `dist`.
 
 Run `npm run sync`, commit the generated catalog and photos, and push before a deploy that should show new or updated Etsy listings. Vercel builds from those committed files.
 
-Products are listed newest first, using the Etsy creation date. The homepage hero is the newest product. Categories come from Etsy shop sections. During `npm run sync`, each listing's `shop_section_id` is mapped to its section title from `GET /v3/application/shops/{shop_id}/sections`. Home Prints, Journals, and Trackers sections are kept as-is. Other listings use the first part of the Etsy title: `journal` goes to Journals, `tracker` goes to Trackers, and everything else stays Planners. Listings with no section are saved as Planners and logged as a warning. The shop nav uses Planners, Journals, Trackers, and Home Prints.
+Products are listed newest first, using the Etsy creation date. The homepage hero is the newest product. Categories come from Etsy shop sections. During `npm run sync`, each listing's `shop_section_id` is mapped to its section title from `GET /v3/application/shops/{shop_id}/sections`. Wall Art, Journals, and Trackers sections are kept as-is, and a section still titled Home Prints is saved as Wall Art. Other listings use the first part of the Etsy title: `journal` goes to Journals, `tracker` goes to Trackers, and everything else stays Planners. Listings with no section are saved as Planners and logged as a warning. The shop nav uses Planners, Journals, Trackers, and Wall Art.
 
 Reminder files live at `https://stivos.github.io/r/<folder>/`. This site only links there. Do not copy them into this repo.
 

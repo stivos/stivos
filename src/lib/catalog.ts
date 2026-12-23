@@ -35,7 +35,7 @@ export const shopCategories = [
   { name: 'Planners', slug: 'planners' },
   { name: 'Journals', slug: 'journals' },
   { name: 'Trackers', slug: 'trackers' },
-  { name: 'Home Prints', slug: 'home-prints' },
+  { name: 'Wall Art', slug: 'wall-art' },
 ] as const;
 
 export type ShopCategory = (typeof shopCategories)[number];

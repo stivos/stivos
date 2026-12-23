@@ -194,7 +194,7 @@
       "slug": "coffee-bar-sign-printable",
       "name": "Coffee Bar Sign Printable",
       "subtitle": "Every home has a corner where the good coffee happens.",
-      "category": "Home Prints",
+      "category": "Wall Art",
       "price": 3.49,
       "blurb": "Every home has a corner where the good coffee happens. A striped café awning over a round espresso-brown sign, in soft blush and cream: \"the corner ESPRESSO BAR. Pull a shot, pull up a chair.\"",
       "highlights": [
@@ -220,7 +220,7 @@
       "slug": "entryway-wall-art-printable",
       "name": "Entryway Wall Art Printable",
       "subtitle": "The little routine at the front door, made into art.",
-      "category": "Home Prints",
+      "category": "Wall Art",
       "price": 3.49,
       "blurb": "The little routine at the front door, made into art. Keys, coat, shoes, and exhale. Bold ink letters with small italic notes (\"on the hook\", \"on the peg\", \"by the door\"), a script \"exhale\" in warm persimmon, and a classic double-line…",
       "highlights": [
@@ -246,7 +246,7 @@
       "slug": "kitchen-wall-art-printable",
       "name": "Kitchen Wall Art Printable",
       "subtitle": "Every good kitchen has something on the stove.",
-      "category": "Home Prints",
+      "category": "Wall Art",
       "price": 3.49,
       "blurb": "Every good kitchen has something on the stove. A hand-drawn red pot simmering away, with fresh lemons on the counter, in tomato red, navy and lemon yellow on warm cream: \"something good is simmering. The kitchen is open. Pull up a chair.\"",
       "highlights": [
@@ -272,7 +272,7 @@
       "slug": "laundry-room-wall-art-printable",
       "name": "Laundry Room Wall Art Printable",
       "subtitle": "A care label for your whole household.",
-      "category": "Home Prints",
+      "category": "Wall Art",
       "price": 3.49,
       "blurb": "A care label for your whole household. \"100% lived in.\" in big olive type on a soft linen label, with real laundry care lines and one honest one: \"Don't iron the small stuff.\"",
       "highlights": [
@@ -626,36 +626,6 @@
       "etsyUrl": "https://www.etsy.com/listing/4641319612/adhd-planner-digital-undated-adhd-daily",
       "etsyListingId": 4641319612,
       "reminders": "adhd",
-      "featured": true,
-      "added": "2026-12-16"
-    },
-    {
-      "slug": "kitchen-almanac",
-      "name": "Kitchen Wall Art Set of 8",
-      "subtitle": "Useful and lovely. Kitchen Almanac is a set of 8 printable charts in deep…",
-      "category": "Home Prints",
-      "price": 7.99,
-      "blurb": "Useful and lovely. Kitchen Almanac is a set of 8 printable charts in deep cobalt and butter yellow, made to hang where you actually cook, brew and pour.",
-      "highlights": [
-        "I. The Egg Clock: boil times from runny to hard",
-        "II. Coffee, by Ratio: espresso to latte, six cups",
-        "III. Oven Guide: Fahrenheit, Celsius and what to bake at each heat",
-        "IV. Kitchen Conversions: cups, tablespoons, teaspoons and milliliters"
-      ],
-      "image": "/products/kitchen-almanac/cover.webp",
-      "gallery": [
-        "/products/kitchen-almanac/02.webp",
-        "/products/kitchen-almanac/03.webp",
-        "/products/kitchen-almanac/04.webp",
-        "/products/kitchen-almanac/05.webp",
-        "/products/kitchen-almanac/06.webp",
-        "/products/kitchen-almanac/07.webp",
-        "/products/kitchen-almanac/08.webp",
-        "/products/kitchen-almanac/09.webp"
-      ],
-      "etsyUrl": "https://www.etsy.com/listing/4641419943/kitchen-wall-art-set-of-8-printable",
-      "etsyListingId": 4641419943,
-      "reminders": "kitchen-almanac",
       "featured": true,
       "added": "2026-12-16"
     },

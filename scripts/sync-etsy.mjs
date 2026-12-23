@@ -224,9 +224,9 @@ function previousMatchScore(listing, product) {
 function listingCategory(listing, sectionNames) {
   const sectionId = listing.shop_section_id;
   const section = sectionId == null ? null : sectionNames.get(sectionId);
-  if (section === 'Home Prints' || section === 'Journals' || section === 'Trackers') {
-    return section;
-  }
+  // The Etsy section may still use the old "Home Prints" title.
+  if (section === 'Wall Art' || section === 'Home Prints') return 'Wall Art';
+  if (section === 'Journals' || section === 'Trackers') return section;
 
   const lead = normalize(cleanText(listing.title).split(',')[0]);
   if (/\bjournals?\b/.test(lead)) return 'Journals';

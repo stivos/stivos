@@ -1,10 +1,10 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-23T14:41:30.972Z",
+  "syncedAt": "2026-12-23T20:01:22.287Z",
   "listings": {
     "4647056720": {
       "slug": "undated-weekly-planner-printable",
-      "updated": 1798036640,
+      "updated": 1798039743,
       "images": [
         {
           "listing_image_id": 9137562109,
@@ -30,7 +30,7 @@
     },
     "4647052184": {
       "slug": "savings-challenge-tracker-spreadsheet",
-      "updated": 1798036201,
+      "updated": 1798039903,
       "images": [
         {
           "listing_image_id": 9137527415,
@@ -56,7 +56,7 @@
     },
     "4647056221": {
       "slug": "gratitude-journal-printable",
-      "updated": 1798035796,
+      "updated": 1798039965,
       "images": [
         {
           "listing_image_id": 9137502195,
@@ -216,7 +216,7 @@
     },
     "4644878247": {
       "slug": "kitchen-wall-art-printable",
-      "updated": 1798034700,
+      "updated": 1798038802,
       "images": [
         {
           "listing_image_id": 9121265863,
@@ -242,7 +242,7 @@
     },
     "4644863311": {
       "slug": "entryway-wall-art-printable",
-      "updated": 1798034733,
+      "updated": 1798038933,
       "images": [
         {
           "listing_image_id": 9073314342,
@@ -659,48 +659,6 @@
         {
           "listing_image_id": 9054332924,
           "file": "07.webp"
-        }
-      ]
-    },
-    "4641419943": {
-      "slug": "kitchen-almanac",
-      "updated": 1797869627,
-      "images": [
-        {
-          "listing_image_id": 9096382181,
-          "file": "cover.webp"
-        },
-        {
-          "listing_image_id": 9096382313,
-          "file": "02.webp"
-        },
-        {
-          "listing_image_id": 9048567598,
-          "file": "03.webp"
-        },
-        {
-          "listing_image_id": 9096382655,
-          "file": "04.webp"
-        },
-        {
-          "listing_image_id": 9096382795,
-          "file": "05.webp"
-        },
-        {
-          "listing_image_id": 9048568082,
-          "file": "06.webp"
-        },
-        {
-          "listing_image_id": 9048569692,
-          "file": "07.webp"
-        },
-        {
-          "listing_image_id": 9048569850,
-          "file": "08.webp"
-        },
-        {
-          "listing_image_id": 9096385687,
-          "file": "09.webp"
         }
       ]
     },
