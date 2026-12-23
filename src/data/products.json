@@ -8,6 +8,35 @@
   },
   "products": [
     {
+      "slug": "blue-canvas-wall-art-11x14",
+      "name": "Blue Canvas Wall Art 11x14",
+      "subtitle": "A quiet patch of morning light, softened into a window-shaped glow, falls…",
+      "category": "Wall Art",
+      "price": 39,
+      "blurb": "A quiet patch of morning light, softened into a window-shaped glow, falls across a simple vase of delicate stems. This understated canvas brings a little stillness to a reading nook, bedroom, or sunlit corner—an easy companion to slow…",
+      "highlights": [
+        "Cotton-polyester composite canvas stretched over a radiata pine frame",
+        "Printed using latex inks",
+        "Available in 60 sizes, with horizontal, vertical, and square options",
+        "Back hanging included for display"
+      ],
+      "image": "/products/blue-canvas-wall-art-11x14/cover.webp",
+      "gallery": [
+        "/products/blue-canvas-wall-art-11x14/02.webp",
+        "/products/blue-canvas-wall-art-11x14/03.webp",
+        "/products/blue-canvas-wall-art-11x14/04.webp",
+        "/products/blue-canvas-wall-art-11x14/05.webp",
+        "/products/blue-canvas-wall-art-11x14/06.webp",
+        "/products/blue-canvas-wall-art-11x14/07.webp",
+        "/products/blue-canvas-wall-art-11x14/08.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4647255920/blue-canvas-wall-art-11x14-window-light",
+      "etsyListingId": 4647255920,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-23"
+    },
+    {
       "slug": "gratitude-journal-printable",
       "name": "Gratitude Journal Printable",
       "subtitle": "Nothing big happened. It counted.",

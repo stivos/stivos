@@ -1,7 +1,45 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-23T20:01:22.287Z",
+  "syncedAt": "2026-12-23T20:09:37.643Z",
   "listings": {
+    "4647255920": {
+      "slug": "blue-canvas-wall-art-11x14",
+      "updated": 1798056005,
+      "images": [
+        {
+          "listing_image_id": 9091216796,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9091217290,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9091217782,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9091218316,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9091218998,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9091219626,
+          "file": "06.webp"
+        },
+        {
+          "listing_image_id": 9091220186,
+          "file": "07.webp"
+        },
+        {
+          "listing_image_id": 9091221272,
+          "file": "08.webp"
+        }
+      ]
+    },
     "4647056720": {
       "slug": "undated-weekly-planner-printable",
       "updated": 1798039743,
