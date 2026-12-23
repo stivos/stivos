@@ -8,6 +8,84 @@
   },
   "products": [
     {
+      "slug": "gratitude-journal-printable",
+      "name": "Gratitude Journal Printable",
+      "subtitle": "Nothing big happened. It counted.",
+      "category": "Journals",
+      "price": 6.99,
+      "blurb": "Nothing big happened. It counted. Ordinary, Lovely is a 90-day gratitude and gentle wins journal you can print at home or use on your tablet. Five minutes, five small lines a day.",
+      "highlights": [
+        "90 daily pages, numbered and undated",
+        "150 different prompts, in a new mix every day",
+        "A 90-day map with one petal to color for each day",
+        "18 look-back pages, one after every five days"
+      ],
+      "image": "/products/gratitude-journal-printable/cover.webp",
+      "gallery": [
+        "/products/gratitude-journal-printable/02.webp",
+        "/products/gratitude-journal-printable/03.webp",
+        "/products/gratitude-journal-printable/04.webp",
+        "/products/gratitude-journal-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4647056221/gratitude-journal-printable-5-minute",
+      "etsyListingId": 4647056221,
+      "reminders": "ordinary-lovely",
+      "featured": true,
+      "added": "2026-12-23"
+    },
+    {
+      "slug": "savings-challenge-tracker-spreadsheet",
+      "name": "Savings Challenge Tracker Spreadsheet",
+      "subtitle": "Start with one dollar. A savings tracker that fills in as you save, with three…",
+      "category": "Trackers",
+      "price": 5.99,
+      "blurb": "Start with one dollar. A savings tracker that fills in as you save, with three challenges in one spreadsheet and printable pages to color by hand.",
+      "highlights": [
+        "100 Envelopes: fill all 100 and you have $5,050. Go smallest first, biggest first or let it surprise you.…",
+        "52 Weeks: a dollar more each week adds up to $1,378. Start low, start high or save the same amount every…",
+        "Picture Goal: set any goal, log your deposits, and a house, car, palm tree or umbrella colors in square by…",
+        "Spreadsheet (.xlsx) for Google Sheets and Excel"
+      ],
+      "image": "/products/savings-challenge-tracker-spreadsheet/cover.webp",
+      "gallery": [
+        "/products/savings-challenge-tracker-spreadsheet/02.webp",
+        "/products/savings-challenge-tracker-spreadsheet/03.webp",
+        "/products/savings-challenge-tracker-spreadsheet/04.webp",
+        "/products/savings-challenge-tracker-spreadsheet/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4647052184/savings-challenge-tracker-spreadsheet",
+      "etsyListingId": 4647052184,
+      "reminders": "savings-challenge",
+      "featured": true,
+      "added": "2026-12-23"
+    },
+    {
+      "slug": "undated-weekly-planner-printable",
+      "name": "Undated Weekly Planner Printable",
+      "subtitle": "Busy Monday. Quiet Friday. The Good Week is an undated weekly desk planner,…",
+      "category": "Planners",
+      "price": 4.99,
+      "blurb": "Busy Monday. Quiet Friday. The Good Week is an undated weekly desk planner, laid out like a newspaper front page. Print one page for any week of any year.",
+      "highlights": [
+        "How to Read The Good Week: a one-page start guide",
+        "The Good Week: a lead story (your one big thing), an energy forecast, five days that step down, a weekend…",
+        "The even edition: seven equal columns for weeks with no slow day",
+        "Extra Edition: a brain dump page with replies you owe, things to buy, and things to let go"
+      ],
+      "image": "/products/undated-weekly-planner-printable/cover.webp",
+      "gallery": [
+        "/products/undated-weekly-planner-printable/02.webp",
+        "/products/undated-weekly-planner-printable/03.webp",
+        "/products/undated-weekly-planner-printable/04.webp",
+        "/products/undated-weekly-planner-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4647056720/undated-weekly-planner-printable",
+      "etsyListingId": 4647056720,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-23"
+    },
+    {
       "slug": "5-year-memory-journal",
       "name": "5 Year Memory Journal",
       "subtitle": "What were you doing on this day last year?",
@@ -83,32 +161,6 @@
       "etsyUrl": "https://www.etsy.com/listing/4645467898/debt-payoff-tracker-debt-snowball",
       "etsyListingId": 4645467898,
       "reminders": "debt-payoff-tracker",
-      "featured": true,
-      "added": "2026-12-21"
-    },
-    {
-      "slug": "kitchen-conversion-chart-printable",
-      "name": "Kitchen Conversion Chart Printable",
-      "subtitle": "Cups to grams, without your phone.",
-      "category": "Home Prints",
-      "price": 3.49,
-      "blurb": "Cups to grams, without your phone. A kitchen conversion chart in terracotta and warm cream, with big numbers you can read from across the kitchen.",
-      "highlights": [
-        "2x3 ratio: 4x6, 8x12, 12x18, 16x24, 24x36 in",
-        "3x4 ratio: 6x8, 9x12, 12x16, 18x24 in",
-        "4x5 ratio: 4x5, 8x10, 16x20 in",
-        "11x14 in"
-      ],
-      "image": "/products/kitchen-conversion-chart-printable/cover.webp",
-      "gallery": [
-        "/products/kitchen-conversion-chart-printable/02.webp",
-        "/products/kitchen-conversion-chart-printable/03.webp",
-        "/products/kitchen-conversion-chart-printable/04.webp",
-        "/products/kitchen-conversion-chart-printable/05.webp"
-      ],
-      "etsyUrl": "https://www.etsy.com/listing/4645508719/kitchen-conversion-chart-printable",
-      "etsyListingId": 4645508719,
-      "reminders": null,
       "featured": true,
       "added": "2026-12-21"
     },

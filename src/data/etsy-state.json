@@ -1,29 +1,81 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-21T19:48:57.314Z",
+  "syncedAt": "2026-12-23T14:41:30.972Z",
   "listings": {
-    "4645508719": {
-      "slug": "kitchen-conversion-chart-printable",
-      "updated": 1797870271,
+    "4647056720": {
+      "slug": "undated-weekly-planner-printable",
+      "updated": 1798036640,
       "images": [
         {
-          "listing_image_id": 9126092173,
+          "listing_image_id": 9137562109,
           "file": "cover.webp"
         },
         {
-          "listing_image_id": 9126092405,
+          "listing_image_id": 9137562353,
           "file": "02.webp"
         },
         {
-          "listing_image_id": 9078265172,
+          "listing_image_id": 9089737804,
           "file": "03.webp"
         },
         {
-          "listing_image_id": 9126092729,
+          "listing_image_id": 9089738004,
           "file": "04.webp"
         },
         {
-          "listing_image_id": 9078265526,
+          "listing_image_id": 9089738164,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4647052184": {
+      "slug": "savings-challenge-tracker-spreadsheet",
+      "updated": 1798036201,
+      "images": [
+        {
+          "listing_image_id": 9137527415,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9137528173,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9089704252,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9137528695,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9089704632,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4647056221": {
+      "slug": "gratitude-journal-printable",
+      "updated": 1798035796,
+      "images": [
+        {
+          "listing_image_id": 9137502195,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9089678146,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9137502665,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9137502817,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9137503029,
           "file": "05.webp"
         }
       ]
@@ -164,14 +216,14 @@
     },
     "4644878247": {
       "slug": "kitchen-wall-art-printable",
-      "updated": 1797791579,
+      "updated": 1798034700,
       "images": [
         {
-          "listing_image_id": 9073439792,
+          "listing_image_id": 9121265863,
           "file": "cover.webp"
         },
         {
-          "listing_image_id": 9121265863,
+          "listing_image_id": 9073439792,
           "file": "02.webp"
         },
         {
@@ -190,14 +242,14 @@
     },
     "4644863311": {
       "slug": "entryway-wall-art-printable",
-      "updated": 1797789846,
+      "updated": 1798034733,
       "images": [
         {
-          "listing_image_id": 9073313128,
+          "listing_image_id": 9073314342,
           "file": "cover.webp"
         },
         {
-          "listing_image_id": 9073314342,
+          "listing_image_id": 9073313128,
           "file": "02.webp"
         },
         {
