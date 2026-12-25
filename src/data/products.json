@@ -35,7 +35,7 @@
     },
     {
       "slug": "entryway-wall-art-printable-keys-phone-wallet-print",
-      "name": "Entryway Wall Art Printable",
+      "name": "Keys Phone Wallet Print",
       "subtitle": "Got everything? A key, a phone and a wallet, shown as soft shapes pressed into…",
       "category": "Wall Art",
       "price": 3.49,
@@ -108,6 +108,33 @@
       "etsyUrl": "https://www.etsy.com/listing/4648183843/pet-care-planner-printable-dog-vaccine",
       "etsyListingId": 4648183843,
       "reminders": "good-pet-file",
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "plaster-hills-canvas-wall-art",
+      "name": "Plaster Hills Canvas Wall Art",
+      "subtitle": "A low sun over three rolling hills, all in warm sand.",
+      "category": "Wall Art",
+      "price": 39,
+      "blurb": "A low sun over three rolling hills, all in warm sand. The picture looks like carved plaster in side light, so a plain wall gets depth without any extra color. The picture carries on around the edges, so it needs no frame.",
+      "highlights": [
+        "1 stretched canvas, 1.25 in deep, vertical",
+        "Your choice of 11 x 14 in or 16 x 20 in",
+        "Matte cotton and polyester canvas over a pine wood frame",
+        "Printed edges"
+      ],
+      "image": "/products/plaster-hills-canvas-wall-art/cover.webp",
+      "gallery": [
+        "/products/plaster-hills-canvas-wall-art/02.webp",
+        "/products/plaster-hills-canvas-wall-art/03.webp",
+        "/products/plaster-hills-canvas-wall-art/04.webp",
+        "/products/plaster-hills-canvas-wall-art/05.webp",
+        "/products/plaster-hills-canvas-wall-art/06.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648388526/plaster-hills-canvas-wall-art-beige-sun",
+      "etsyListingId": 4648388526,
+      "reminders": null,
       "featured": true,
       "added": "2026-12-25"
     },

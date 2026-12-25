@@ -49,11 +49,23 @@ const usedNames = new Set(reservedNames);
 const nextState = { shopId, syncedAt: new Date().toISOString(), listings: {} };
 const products = [];
 const listingById = new Map(listings.map((listing) => [listing.listing_id, listing]));
+const shortNameCounts = new Map();
+for (const listing of listings) {
+  const shortName = listingCopy(listing).name;
+  shortNameCounts.set(shortName, (shortNameCounts.get(shortName) || 0) + 1);
+}
+const shortNameOwner = new Map();
+for (const listing of [...listings].sort((a, b) => listingDate(a).localeCompare(listingDate(b)) || a.listing_id - b.listing_id)) {
+  const shortName = listingCopy(listing).name;
+  if ((shortNameCounts.get(shortName) || 0) > 1 && !shortNameOwner.has(shortName)) {
+    shortNameOwner.set(shortName, listing.listing_id);
+  }
+}
 
 for (const listing of listings) {
   const previous = previousMatches.get(listing.listing_id) || null;
   const copy = listingCopy(listing);
-  const name = previous ? copy.name : distinctName(listing, copy.name, usedNames);
+  const name = listingName(listing, copy.name, previous, usedNames, shortNameOwner);
   usedNames.add(name);
   const slugBase =
     previous?.slug ||
@@ -586,6 +598,13 @@ function assignReminderFolders(products, listingById, reminderPages) {
 
 function listingHaystack(listing, slug) {
   return normalize(`${slug} ${listing?.title || ''} ${(listing?.tags || []).join(' ')} ${listing?.description || ''}`);
+}
+
+function listingName(listing, copyName, previous, usedNames, shortNameOwner) {
+  const owner = shortNameOwner.get(copyName);
+  if (!owner || owner === listing.listing_id) return copyName;
+  if (previous?.name && previous.name !== copyName && !usedNames.has(previous.name)) return previous.name;
+  return distinctName(listing, copyName, usedNames);
 }
 
 function distinctName(listing, name, usedNames) {

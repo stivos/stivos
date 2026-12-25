@@ -1,10 +1,40 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-25T06:33:05.277Z",
+  "syncedAt": "2026-12-25T15:49:44.354Z",
   "listings": {
+    "4648388526": {
+      "slug": "plaster-hills-canvas-wall-art",
+      "updated": 1798212803,
+      "images": [
+        {
+          "listing_image_id": 9148018481,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9100197018,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9148019373,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9100197870,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9100198250,
+          "file": "05.webp"
+        },
+        {
+          "listing_image_id": 9148020561,
+          "file": "06.webp"
+        }
+      ]
+    },
     "4648192001": {
       "slug": "sunset-wall-art-set-of-3",
-      "updated": 1798179097,
+      "updated": 1798212660,
       "images": [
         {
           "listing_image_id": 9098397398,
@@ -30,7 +60,7 @@
     },
     "4648189099": {
       "slug": "entryway-wall-art-printable-keys-phone-wallet-print",
-      "updated": 1798178611,
+      "updated": 1798182382,
       "images": [
         {
           "listing_image_id": 9098369814,
@@ -56,7 +86,7 @@
     },
     "4648187119": {
       "slug": "water-and-steps-tracker",
-      "updated": 1798178137,
+      "updated": 1798181368,
       "images": [
         {
           "listing_image_id": 9146169181,
@@ -82,7 +112,7 @@
     },
     "4648186085": {
       "slug": "subscription-tracker-spreadsheet",
-      "updated": 1798177882,
+      "updated": 1798181438,
       "images": [
         {
           "listing_image_id": 9146162483,
@@ -108,7 +138,7 @@
     },
     "4648185303": {
       "slug": "travel-journal-template",
-      "updated": 1798177693,
+      "updated": 1798181555,
       "images": [
         {
           "listing_image_id": 9098330204,
@@ -134,7 +164,7 @@
     },
     "4648183843": {
       "slug": "pet-care-planner-printable",
-      "updated": 1798177347,
+      "updated": 1798180886,
       "images": [
         {
           "listing_image_id": 9098273152,
@@ -250,7 +280,7 @@
     },
     "4647056720": {
       "slug": "undated-weekly-planner-printable",
-      "updated": 1798039743,
+      "updated": 1798212367,
       "images": [
         {
           "listing_image_id": 9137562109,
@@ -328,10 +358,10 @@
     },
     "4645503391": {
       "slug": "5-year-memory-journal",
-      "updated": 1797870284,
+      "updated": 1798212550,
       "images": [
         {
-          "listing_image_id": 9126053195,
+          "listing_image_id": 9148003097,
           "file": "cover.webp"
         },
         {
@@ -380,10 +410,10 @@
     },
     "4645467898": {
       "slug": "debt-payoff-tracker",
-      "updated": 1797866905,
+      "updated": 1798212586,
       "images": [
         {
-          "listing_image_id": 9078120380,
+          "listing_image_id": 9100183398,
           "file": "cover.webp"
         },
         {
@@ -410,10 +440,10 @@
     },
     "4645126334": {
       "slug": "anxiety-workbook-printable",
-      "updated": 1797819213,
+      "updated": 1798212606,
       "images": [
         {
-          "listing_image_id": 9075308088,
+          "listing_image_id": 9148006507,
           "file": "cover.webp"
         },
         {
@@ -436,10 +466,10 @@
     },
     "4644889775": {
       "slug": "sleep-journal-printable",
-      "updated": 1797792595,
+      "updated": 1798213577,
       "images": [
         {
-          "listing_image_id": 9073522752,
+          "listing_image_id": 9100240780,
           "file": "cover.webp"
         },
         {
@@ -540,10 +570,10 @@
     },
     "4644562402": {
       "slug": "laundry-room-wall-art-printable",
-      "updated": 1797743669,
+      "updated": 1798212647,
       "images": [
         {
-          "listing_image_id": 9118938847,
+          "listing_image_id": 9100186716,
           "file": "cover.webp"
         },
         {
@@ -566,10 +596,10 @@
     },
     "4644388768": {
       "slug": "2027-reading-journal-google-sheets",
-      "updated": 1797870021,
+      "updated": 1798213607,
       "images": [
         {
-          "listing_image_id": 9117838127,
+          "listing_image_id": 9148060033,
           "file": "cover.webp"
         },
         {
@@ -626,10 +656,10 @@
     },
     "4644150072": {
       "slug": "2027-vision-board-kit-printable",
-      "updated": 1797869379,
+      "updated": 1798213547,
       "images": [
         {
-          "listing_image_id": 9068331190,
+          "listing_image_id": 9100239264,
           "file": "cover.webp"
         },
         {
@@ -694,10 +724,10 @@
     },
     "4643742511": {
       "slug": "habit-tracker-2027",
-      "updated": 1797870576,
+      "updated": 1798213371,
       "images": [
         {
-          "listing_image_id": 9065310004,
+          "listing_image_id": 9148052195,
           "file": "cover.webp"
         },
         {
@@ -728,10 +758,10 @@
     },
     "4643726528": {
       "slug": "new-year-reset-kit",
-      "updated": 1797870547,
+      "updated": 1798213647,
       "images": [
         {
-          "listing_image_id": 9113080429,
+          "listing_image_id": 9100244670,
           "file": "cover.webp"
         },
         {
@@ -804,10 +834,10 @@
     },
     "4642933785": {
       "slug": "bill-runway-budget-planner",
-      "updated": 1797869729,
+      "updated": 1798213663,
       "images": [
         {
-          "listing_image_id": 9059404580,
+          "listing_image_id": 9148067419,
           "file": "cover.webp"
         },
         {
@@ -838,10 +868,10 @@
     },
     "4642873920": {
       "slug": "home-reset-cleaning-planner",
-      "updated": 1797870587,
+      "updated": 1798212569,
       "images": [
         {
-          "listing_image_id": 9059211208,
+          "listing_image_id": 9100182396,
           "file": "cover.webp"
         },
         {
@@ -876,10 +906,10 @@
     },
     "4642215240": {
       "slug": "tax-season-organizer",
-      "updated": 1797869624,
+      "updated": 1798213442,
       "images": [
         {
-          "listing_image_id": 9117910309,
+          "listing_image_id": 9148055739,
           "file": "cover.webp"
         },
         {
@@ -910,10 +940,10 @@
     },
     "4641374565": {
       "slug": "softer-days-journal",
-      "updated": 1797870098,
+      "updated": 1798213463,
       "images": [
         {
-          "listing_image_id": 9117834591,
+          "listing_image_id": 9100235002,
           "file": "cover.webp"
         },
         {
@@ -940,10 +970,10 @@
     },
     "4641319612": {
       "slug": "steady-adhd-planner",
-      "updated": 1797870124,
+      "updated": 1798213484,
       "images": [
         {
-          "listing_image_id": 9117836603,
+          "listing_image_id": 9100236122,
           "file": "cover.webp"
         },
         {
