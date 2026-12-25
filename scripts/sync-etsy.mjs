@@ -35,26 +35,41 @@ if (listings.length === 0) {
 
 const sectionNames = new Map(sections.map((section) => [section.shop_section_id, section.title]));
 const previousMatches = matchPreviousProducts(listings, previousByListingId, previousCatalog.products);
-const usedSlugs = new Set();
+const reminderPages = await loadReminderPages(reminderFolders);
+// Keep addresses already published. A newer listing with the same short name must not take them.
+const reservedSlugs = new Set();
+const reservedNames = new Set();
+for (const listing of listings) {
+  const previous = previousMatches.get(listing.listing_id);
+  if (previous?.slug) reservedSlugs.add(previous.slug);
+  if (previous?.name) reservedNames.add(previous.name);
+}
+const usedSlugs = new Set(reservedSlugs);
+const usedNames = new Set(reservedNames);
 const nextState = { shopId, syncedAt: new Date().toISOString(), listings: {} };
 const products = [];
+const listingById = new Map(listings.map((listing) => [listing.listing_id, listing]));
 
 for (const listing of listings) {
   const previous = previousMatches.get(listing.listing_id) || null;
   const copy = listingCopy(listing);
-  const slug = uniqueSlug(previous?.slug || slugFromTitle(copy.name), listing.listing_id, usedSlugs);
+  const name = previous ? copy.name : distinctName(listing, copy.name, usedNames);
+  usedNames.add(name);
+  const slugBase =
+    previous?.slug ||
+    (name === copy.name ? slugFromTitle(name) : slugFromTitle(`${copy.name} ${name}`));
+  const slug = previous?.slug || uniqueSlug(slugBase, listing.listing_id, usedSlugs);
   const images = await syncListingImages(listing, slug, previousState.listings?.[String(listing.listing_id)]);
   const extras = await productExtras({
     listing,
     slug,
     previous,
-    reminderFolders,
     demoFolders,
   });
 
   products.push({
     slug,
-    name: copy.name,
+    name,
     subtitle: copy.subtitle,
     category: listingCategory(listing, sectionNames),
     price: listingPrice(listing),
@@ -76,6 +91,8 @@ for (const listing of listings) {
     images: images.ids,
   };
 }
+
+assignReminderFolders(products, listingById, reminderPages);
 
 products.sort((a, b) => b.added.localeCompare(a.added) || a.name.localeCompare(b.name));
 removeStaleProductFolders(new Set(products.map((product) => product.slug)));
@@ -231,6 +248,7 @@ function listingCategory(listing, sectionNames) {
   const lead = normalize(cleanText(listing.title).split(',')[0]);
   if (/\bjournals?\b/.test(lead)) return 'Journals';
   if (/\btrackers?\b/.test(lead)) return 'Trackers';
+  if (/\bwall art\b/.test(lead)) return 'Wall Art';
 
   if (section === 'Planners') return 'Planners';
 
@@ -266,15 +284,32 @@ async function fetchActiveListings(shopId) {
   let offset = 0;
   const limit = 100;
 
-  while (true) {
-    const page = await etsyGet(`/shops/${shopId}/listings/active`, {
-      limit: String(limit),
-      offset: String(offset),
-    });
-    const batch = page.results || [];
-    listings.push(...batch);
-    if (batch.length < limit) break;
-    offset += limit;
+  // Etsy's default order can omit a listing that other sorts still return.
+  const seen = new Set();
+  let expected = 0;
+  for (const sortOrder of ['desc', 'asc']) {
+    offset = 0;
+    while (true) {
+      const page = await etsyGet(`/shops/${shopId}/listings/active`, {
+        limit: String(limit),
+        offset: String(offset),
+        sort_on: 'created',
+        sort_order: sortOrder,
+      });
+      expected = Math.max(expected, page.count || 0);
+      const batch = page.results || [];
+      for (const listing of batch) {
+        if (seen.has(listing.listing_id)) continue;
+        seen.add(listing.listing_id);
+        listings.push(listing);
+      }
+      if (batch.length < limit) break;
+      offset += limit;
+    }
+  }
+
+  if (listings.length < expected) {
+    console.warn(`Etsy reported ${expected} active listings but returned ${listings.length}`);
   }
 
   const detailed = [];
@@ -296,6 +331,21 @@ async function fetchActiveListings(shopId) {
 async function fetchShopSections(shopId) {
   const data = await etsyGet(`/shops/${shopId}/sections`);
   return data.results || [];
+}
+
+async function loadReminderPages(folders) {
+  const pages = [];
+  for (const folder of folders) {
+    try {
+      const response = await fetch(`https://stivos.github.io/r/${folder}/`);
+      const html = response.ok ? await response.text() : '';
+      const title = html.match(/<title>([^<]+)/i)?.[1]?.replace(/\s*·\s*Reminders\s*$/i, '').trim() || '';
+      pages.push({ folder, title });
+    } catch {
+      pages.push({ folder, title: '' });
+    }
+  }
+  return pages;
 }
 
 async function listGithubFolders(dir) {
@@ -468,17 +518,14 @@ function listingDate(listing) {
   return date.toISOString().slice(0, 10);
 }
 
-async function productExtras({ listing, slug, previous, reminderFolders, demoFolders }) {
+async function productExtras({ listing, slug, previous, demoFolders }) {
   const description = listing.description || '';
   const reminderFromCopy = description.match(/stivos\.github\.io\/r\/([a-z0-9-]+)/i)?.[1] || null;
   const demoFromCopy = description.match(/https:\/\/stivos\.github\.io\/demo\/[a-z0-9-]+\/?/i)?.[0] || null;
 
   let reminders = previous?.reminders ?? null;
-  if (!reminders) {
-    reminders = reminderFromCopy || matchReminderFolder(listing, slug, reminderFolders);
-  } else if (reminderFromCopy) {
-    reminders = reminderFromCopy;
-  }
+  if (!reminders) reminders = reminderFromCopy;
+  else if (reminderFromCopy) reminders = reminderFromCopy;
 
   let demoUrl = previous?.demoUrl || null;
   if (!demoUrl) {
@@ -491,16 +538,61 @@ async function productExtras({ listing, slug, previous, reminderFolders, demoFol
   return { reminders, demoUrl };
 }
 
-function matchReminderFolder(listing, slug, reminderFolders) {
-  const slugMatch = reminderFolders.find((folder) => folder === slug || slug.includes(folder) || folder.includes(slug));
-  if (slugMatch) return slugMatch;
+function assignReminderFolders(products, listingById, reminderPages) {
+  const claimed = new Set(products.map((product) => product.reminders).filter(Boolean));
+  const openPages = () => reminderPages.filter((page) => !claimed.has(page.folder));
 
-  const haystack = normalize(`${slug} ${listing.title || ''} ${(listing.tags || []).join(' ')} ${listing.description || ''}`);
-  const tokenMatches = reminderFolders.filter((folder) => {
-    const tokens = folder.split('-').filter((token) => token.length > 2);
-    return tokens.length > 0 && tokens.every((token) => haystack.includes(token));
-  });
-  return tokenMatches.length === 1 ? tokenMatches[0] : null;
+  const assign = (product, folder) => {
+    if (!folder || claimed.has(folder)) return;
+    product.reminders = folder;
+    claimed.add(folder);
+  };
+
+  for (const product of products) {
+    if (product.reminders) continue;
+    const listing = listingById.get(product.etsyListingId);
+    const haystack = listingHaystack(listing, product.slug);
+    const titleMatches = openPages().filter((page) => page.title && haystack.includes(normalize(page.title)));
+    if (titleMatches.length === 1) assign(product, titleMatches[0].folder);
+  }
+
+  for (const product of products) {
+    if (product.reminders) continue;
+    const listing = listingById.get(product.etsyListingId);
+    const words = new Set(listingHaystack(listing, product.slug).split(' '));
+    const wordMatches = openPages().filter((page) => {
+      const tokens = normalize(page.title).split(' ').filter((token) => token.length > 3);
+      return tokens.length >= 3 && tokens.every((token) => words.has(token));
+    });
+    if (wordMatches.length === 1) assign(product, wordMatches[0].folder);
+  }
+
+  for (const product of products) {
+    if (product.reminders) continue;
+    const listing = listingById.get(product.etsyListingId);
+    const words = new Set(listingHaystack(listing, product.slug).split(' '));
+    const tokenMatches = openPages().filter((page) => {
+      const tokens = page.folder.split('-').filter((token) => token.length > 2);
+      const generic = new Set(['planner', 'digital', 'goal', 'tracker', 'journal', 'habit', 'printable']);
+      return (
+        tokens.length > 0 &&
+        tokens.some((token) => !generic.has(token)) &&
+        tokens.every((token) => words.has(token))
+      );
+    });
+    if (tokenMatches.length === 1) assign(product, tokenMatches[0].folder);
+  }
+}
+
+function listingHaystack(listing, slug) {
+  return normalize(`${slug} ${listing?.title || ''} ${(listing?.tags || []).join(' ')} ${listing?.description || ''}`);
+}
+
+function distinctName(listing, name, usedNames) {
+  if (!usedNames.has(name)) return name;
+  const extra = cleanText(listing.title).split(',')[1]?.trim();
+  if (extra && !usedNames.has(extra)) return clip(extra, 60);
+  return name;
 }
 
 function uniqueSlug(base, listingId, used) {

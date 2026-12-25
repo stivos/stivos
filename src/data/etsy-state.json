@@ -1,10 +1,218 @@
 {
   "shopId": 69650659,
-  "syncedAt": "2026-12-23T20:09:37.643Z",
+  "syncedAt": "2026-12-25T06:33:05.277Z",
   "listings": {
+    "4648192001": {
+      "slug": "sunset-wall-art-set-of-3",
+      "updated": 1798179097,
+      "images": [
+        {
+          "listing_image_id": 9098397398,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9098397460,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9146218425,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9098397690,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9146218679,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4648189099": {
+      "slug": "entryway-wall-art-printable-keys-phone-wallet-print",
+      "updated": 1798178611,
+      "images": [
+        {
+          "listing_image_id": 9098369814,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9098369964,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9098370116,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9098370256,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9146191589,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4648187119": {
+      "slug": "water-and-steps-tracker",
+      "updated": 1798178137,
+      "images": [
+        {
+          "listing_image_id": 9146169181,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9146169311,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9146169453,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9146169553,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9146169783,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4648186085": {
+      "slug": "subscription-tracker-spreadsheet",
+      "updated": 1798177882,
+      "images": [
+        {
+          "listing_image_id": 9146162483,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9098341204,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9146162813,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9146162947,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9098341636,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4648185303": {
+      "slug": "travel-journal-template",
+      "updated": 1798177693,
+      "images": [
+        {
+          "listing_image_id": 9098330204,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9146151893,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9098330782,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9098330930,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9146152349,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4648183843": {
+      "slug": "pet-care-planner-printable",
+      "updated": 1798177347,
+      "images": [
+        {
+          "listing_image_id": 9098273152,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9146093383,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9098273622,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9098273846,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9098273972,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4648142271": {
+      "slug": "dream-journal-printable",
+      "updated": 1798174638,
+      "images": [
+        {
+          "listing_image_id": 9097888432,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9145709087,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9097888638,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9097888756,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9145709447,
+          "file": "05.webp"
+        }
+      ]
+    },
+    "4648103310": {
+      "slug": "moving-planner-printable",
+      "updated": 1798171610,
+      "images": [
+        {
+          "listing_image_id": 9097826444,
+          "file": "cover.webp"
+        },
+        {
+          "listing_image_id": 9145647241,
+          "file": "02.webp"
+        },
+        {
+          "listing_image_id": 9145647399,
+          "file": "03.webp"
+        },
+        {
+          "listing_image_id": 9097826938,
+          "file": "04.webp"
+        },
+        {
+          "listing_image_id": 9097827450,
+          "file": "05.webp"
+        }
+      ]
+    },
     "4647255920": {
       "slug": "blue-canvas-wall-art-11x14",
-      "updated": 1798056005,
+      "updated": 1798059114,
       "images": [
         {
           "listing_image_id": 9091216796,

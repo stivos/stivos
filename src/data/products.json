@@ -8,6 +8,214 @@
   },
   "products": [
     {
+      "slug": "dream-journal-printable",
+      "name": "Dream Journal Printable",
+      "subtitle": "Write it down before it fades.",
+      "category": "Journals",
+      "price": 6.99,
+      "blurb": "Write it down before it fades. A dream journal for sixty nights. The lines on each page get lighter as you go down, the same way a dream does.",
+      "highlights": [
+        "60 dream pages with fading lines, a title, one small question and how much is left",
+        "All my dreams: two index pages to give each night a title",
+        "What comes back: color a square each time stairs, water or an old house returns",
+        "Places, people, and two pages for the same dream"
+      ],
+      "image": "/products/dream-journal-printable/cover.webp",
+      "gallery": [
+        "/products/dream-journal-printable/02.webp",
+        "/products/dream-journal-printable/03.webp",
+        "/products/dream-journal-printable/04.webp",
+        "/products/dream-journal-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648142271/dream-journal-printable-digital-dream",
+      "etsyListingId": 4648142271,
+      "reminders": "before-it-fades",
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "entryway-wall-art-printable-keys-phone-wallet-print",
+      "name": "Entryway Wall Art Printable",
+      "subtitle": "Got everything? A key, a phone and a wallet, shown as soft shapes pressed into…",
+      "category": "Wall Art",
+      "price": 3.49,
+      "blurb": "Got everything? A key, a phone and a wallet, shown as soft shapes pressed into plaster with window light falling across them. There are no words on it, just a quiet reminder by the door.",
+      "highlights": [
+        "2x3 ratio: 4x6, 8x12, 12x18, 16x24, 20x30, 24x36 in",
+        "3x4 ratio: 6x8, 9x12, 12x16, 18x24 in",
+        "4x5 ratio: 8x10, 16x20 in",
+        "11x14 in"
+      ],
+      "image": "/products/entryway-wall-art-printable-keys-phone-wallet-print/cover.webp",
+      "gallery": [
+        "/products/entryway-wall-art-printable-keys-phone-wallet-print/02.webp",
+        "/products/entryway-wall-art-printable-keys-phone-wallet-print/03.webp",
+        "/products/entryway-wall-art-printable-keys-phone-wallet-print/04.webp",
+        "/products/entryway-wall-art-printable-keys-phone-wallet-print/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648189099/entryway-wall-art-printable-keys-phone",
+      "etsyListingId": 4648189099,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "moving-planner-printable",
+      "name": "Moving Planner Printable",
+      "subtitle": "Know what's in box 14. Every box gets a number.",
+      "category": "Planners",
+      "price": 5.99,
+      "blurb": "Know what's in box 14. Every box gets a number. Write the number once on the box and once on the list, and you can find the kettle on the first night.",
+      "highlights": [
+        "80 numbered box labels to print, cut and stick, plus 8 blank ones",
+        "Box list from 1 to 80 with room, contents, open first and unpacked",
+        "One-page move: your open-first box, your list and your countdown together",
+        "30-day countdown and to-do lists from eight weeks out"
+      ],
+      "image": "/products/moving-planner-printable/cover.webp",
+      "gallery": [
+        "/products/moving-planner-printable/02.webp",
+        "/products/moving-planner-printable/03.webp",
+        "/products/moving-planner-printable/04.webp",
+        "/products/moving-planner-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648103310/moving-planner-printable-moving-box",
+      "etsyListingId": 4648103310,
+      "reminders": "box-by-box",
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "pet-care-planner-printable",
+      "name": "Pet Care Planner Printable",
+      "subtitle": "You already study your pet. Here is somewhere to write it down.",
+      "category": "Planners",
+      "price": 5.99,
+      "blurb": "You already study your pet. Here is somewhere to write it down. A pet care planner made like an old field guide, for shots, meals, medicine, vet visits and the odd things only you have noticed.",
+      "highlights": [
+        "Two covers, one dog and one cat",
+        "The subject: photo, microchip, allergies, known to love, known to fear",
+        "Markings: a dog page and a cat page where you number each lump, scar or sore spot",
+        "Shots and when they run out, and doses for all four seasons"
+      ],
+      "image": "/products/pet-care-planner-printable/cover.webp",
+      "gallery": [
+        "/products/pet-care-planner-printable/02.webp",
+        "/products/pet-care-planner-printable/03.webp",
+        "/products/pet-care-planner-printable/04.webp",
+        "/products/pet-care-planner-printable/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648183843/pet-care-planner-printable-dog-vaccine",
+      "etsyListingId": 4648183843,
+      "reminders": "good-pet-file",
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "subscription-tracker-spreadsheet",
+      "name": "Subscription Tracker Spreadsheet",
+      "subtitle": "Still paying for that? List your subscriptions once and see what they cost a…",
+      "category": "Trackers",
+      "price": 5.99,
+      "blurb": "Still paying for that? List your subscriptions once and see what they cost a year. Mark the ones you want to cancel, and the sheet shows what you would save.",
+      "highlights": [
+        "Subscriptions: up to 100, with cost per month, cost per year and the next renewal date",
+        "Cancel list: everything you marked Cancel, in one place",
+        "Coming up: the next charges, and what each month will take",
+        "Free trials: when each one starts to charge you"
+      ],
+      "image": "/products/subscription-tracker-spreadsheet/cover.webp",
+      "gallery": [
+        "/products/subscription-tracker-spreadsheet/02.webp",
+        "/products/subscription-tracker-spreadsheet/03.webp",
+        "/products/subscription-tracker-spreadsheet/04.webp",
+        "/products/subscription-tracker-spreadsheet/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648186085/subscription-tracker-spreadsheet-google",
+      "etsyListingId": 4648186085,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "sunset-wall-art-set-of-3",
+      "name": "Sunset Wall Art Set of 3",
+      "subtitle": "One sunset, three windows. The open sea seen through an arched plaster window:…",
+      "category": "Wall Art",
+      "price": 7.99,
+      "blurb": "One sunset, three windows. The open sea seen through an arched plaster window: gold in the late afternoon, rose as the sun goes down, then violet dusk. The horizon lines up across all three when you hang them side by side.",
+      "highlights": [
+        "2x3 ratio: 4x6, 8x12, 12x18, 16x24, 20x30, 24x36 in",
+        "3x4 ratio: 6x8, 9x12, 12x16, 18x24 in",
+        "4x5 ratio: 8x10, 16x20 in",
+        "11x14 in"
+      ],
+      "image": "/products/sunset-wall-art-set-of-3/cover.webp",
+      "gallery": [
+        "/products/sunset-wall-art-set-of-3/02.webp",
+        "/products/sunset-wall-art-set-of-3/03.webp",
+        "/products/sunset-wall-art-set-of-3/04.webp",
+        "/products/sunset-wall-art-set-of-3/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648192001/sunset-wall-art-set-of-3-arch-window",
+      "etsyListingId": 4648192001,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "travel-journal-template",
+      "name": "Travel Journal Template",
+      "subtitle": "Turn your trip into a magazine.",
+      "category": "Journals",
+      "price": 7.99,
+      "blurb": "Turn your trip into a magazine. Put your own city on the cover, drop in your photos and type your stories. When you finish, you have an issue to keep.",
+      "highlights": [
+        "3 covers to choose from",
+        "Contents and a letter from the editor",
+        "Day by day, for up to eight days",
+        "The long story, and a full-page photo"
+      ],
+      "image": "/products/travel-journal-template/cover.webp",
+      "gallery": [
+        "/products/travel-journal-template/02.webp",
+        "/products/travel-journal-template/03.webp",
+        "/products/travel-journal-template/04.webp",
+        "/products/travel-journal-template/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648185303/travel-journal-template-travel-magazine",
+      "etsyListingId": 4648185303,
+      "reminders": "the-trip-issue",
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "water-and-steps-tracker",
+      "name": "Water and Steps Tracker",
+      "subtitle": "Half water. Half steps. Every day is one small square.",
+      "category": "Trackers",
+      "price": 4.99,
+      "blurb": "Half water. Half steps. Every day is one small square. Color one half when you drink enough and the other half when you walk enough. You decide what enough means.",
+      "highlights": [
+        "Your two numbers: pick a water goal and a step goal you can reach on a normal day",
+        "The year page: all 365 days on one page",
+        "12 undated month pages with room for your step count",
+        "Look back: a page for what worked"
+      ],
+      "image": "/products/water-and-steps-tracker/cover.webp",
+      "gallery": [
+        "/products/water-and-steps-tracker/02.webp",
+        "/products/water-and-steps-tracker/03.webp",
+        "/products/water-and-steps-tracker/04.webp",
+        "/products/water-and-steps-tracker/05.webp"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4648187119/water-and-steps-tracker-365-day-habit",
+      "etsyListingId": 4648187119,
+      "reminders": null,
+      "featured": true,
+      "added": "2026-12-25"
+    },
+    {
       "slug": "blue-canvas-wall-art-11x14",
       "name": "Blue Canvas Wall Art 11x14",
       "subtitle": "A quiet patch of morning light, softened into a window-shaped glow, falls…",
@@ -110,7 +318,7 @@
       ],
       "etsyUrl": "https://www.etsy.com/listing/4647056720/undated-weekly-planner-printable",
       "etsyListingId": 4647056720,
-      "reminders": null,
+      "reminders": "the-good-week",
       "featured": true,
       "added": "2026-12-23"
     },
